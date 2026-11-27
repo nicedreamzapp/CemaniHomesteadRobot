@@ -4,7 +4,7 @@
 
 Watch Cemani in action:
 
-https://github.com/user-attachments/assets/77248efc-3c77-48ee-86ef-2730b248fb54
+[![Watch Cemani in action](https://img.youtube.com/vi/T_mInSw7k_I/maxresdefault.jpg)](https://www.youtube.com/watch?v=T_mInSw7k_I)
 
 <p align="center">
   <a href="https://youtu.be/NWnGvvdvRik">
