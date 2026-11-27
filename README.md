@@ -2,6 +2,10 @@
 
 # Cemani Homestead Robot
 
+Watch Cemani in action:
+
+https://github.com/user-attachments/assets/77248efc-3c77-48ee-86ef-2730b248fb54
+
 <p align="center">
   <a href="https://youtu.be/NWnGvvdvRik">
     <img src="https://img.youtube.com/vi/NWnGvvdvRik/maxresdefault.jpg" width="640" alt="Backyard robot demo">
