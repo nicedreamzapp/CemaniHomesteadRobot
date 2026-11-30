@@ -252,6 +252,8 @@ Depth Anything V2        Laser Point Cloud
 
 ### Hardware
 
+Wiring guide: one tab per component, real photos, every wire: [open the guide](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/wiring/)
+
 | Component | Specification |
 |-----------|---------------|
 | **Drive** | 4x ZLLG80ASM250 hub motors (250W each, 1kW total) |
