@@ -303,12 +303,13 @@ ARM = (12.5, 57.3)      # tie rod hole: 12.5 out, 57.3 ahead of the pin (both pl
 ACTH = (48.0, -63.0)    # actuator hole, right plate only (moved 11/18 so it never goes over dead center, PHYSICS.md)
 SLOTS = [(-9, -32.75), (-9, 32.75), (32, -32.75), (32, 32.75)]   # black plate screw slots (8 x 13 mm) / standoffs
 BPU = 11.5              # black plate centre, outward of the pivot (20.5 mm inboard of the side rail, same as the back)
-HEIM_SPC, HEIM_T, HEIM_OD, HEIM_L = 8.0, 11.1, 22.23, 34.93
+HEIM_SPC, HEIM_T, HEIM_OD, HEIM_L = 2.0, 11.1, 22.23, 34.93   # 11/30 fit check: 2 mm 5/16 washer (8 mm spacer hit the bearing flange)
 # actuator: Glideforce LACT4P-12V-10, 246-346 mm hole to hole; back pin on bracket 2314 under a 110 mm 2020 stub under the left side rail
 ACT_RET, ACT_EXT = 246.0, 346.0
-STUB_L, STUB_Y = 110.0, -30.0           # stub ~10 1/4 in behind the front wheel centres
+STUB_L, STUB_Y = 110.0, -24.0           # 11/30 fit check: was -30 (front and rear actuators hit each other)
+ACT_DROP = 8.0                          # 11/30 fit check: actuator 8 mm lower (8 mm spacer under the rod end and the bracket)
 BRK_PIN_H = 29.2
-ACT_PIN = Vector((-65.5, STUB_Y, -20.0 - BRK_PIN_H))
+ACT_PIN = Vector((-71.0, STUB_Y, -20.0 - ACT_DROP - BRK_PIN_H))   # 11/30: was x -65.5
 PL, PR = Vector((-(XR - PIV), YAX, 0)), Vector((XR - PIV, YAX, 0))
 
 def rotz(v, deg):
@@ -323,7 +324,7 @@ def right_for(aL):   # right plate angle that keeps the tie rod length
 def left_for(aR):
     f = lambda aL: abs((tipL(aL) - tipR(aR)).length - TIE)
     return min((aR + k*0.01 for k in range(-2000, 2001)), key=f)
-Z_ACTEND = Z_PLATE - 6
+Z_ACTEND = Z_PLATE - 6 - ACT_DROP
 def act_len(aR): return ((PR + rotz(ACTH, aR) + Vector((0, 0, Z_ACTEND))) - ACT_PIN).length
 
 MAXT = 30.0   # inside wheel at full lock
@@ -391,11 +392,11 @@ def corner(sx, sy, steer, front):
             add(cyl("fender_washer", *Lc(u, v, Zg(Z_INS + 0.6)), 10, 1.2, BOLT, verts=24))
             add(cyl("nylock", *Lc(u, v, Zg(Z_INS + 1.2 + 2.5)), 4.6, 5, BOLT, verts=6))
             add(cyl("m5x40_head", *Lc(u, v, -BLACK_T - 2.5), 4.25, 5, BOLT, verts=6))
-        # heim joint on an 8 mm spacer on top of the arm hole, 5/16 bolt down, nylock under the plate
+        # heim joint on a 2 mm 5/16 washer on top of the arm hole, 5/16 bolt down, nylock under the plate
         add(cyl("heim_spacer", *Lc(*ARM, Zg(Z_INS + HEIM_SPC/2)), 8, HEIM_SPC, CHROME, verts=20))
         add(cyl("heim_bolt_head", *Lc(*ARM, Zg(Z_INS + HEIM_SPC + HEIM_T + 2.5)), 7, 5, BOLT, verts=6))
         add(cyl("heim_nylock", *Lc(*ARM, Zg(Z_PLATE - 3.5)), 7, 7, BOLT, verts=6))
-        if sx > 0:   # actuator rod end under the right plate: 1/4-20 x 1-1/2 bolt down, nylock under the rod end
+        if sx > 0:   # actuator rod end under the right plate on an 8 mm spacer: 1/4-20 x 2 in bolt down, nylock under the rod end
             add(cyl("act_bolt_head", *Lc(*ACTH, Zg(Z_INS + 2)), 6, 4, BOLT, verts=6))
             add(cyl("act_nylock", *Lc(*ACTH, Zg(Z_ACTEND - 9)), 6, 6, BOLT, verts=6))
         add(box("blackplate", *Lc(BPU, 0, -BLACK_T/2), 56, 100, BLACK_T, BLKANO, bevel=1.5))
@@ -459,11 +460,12 @@ extr("act_stub", STUB_L, "x", stub_x, STUB_Y, -10)
 box("Lbrk_stub", -XR + 11.5, STUB_Y, 10, 3, 20, 20, ALU)
 box("Lbrk_stub", -XR + 22, STUB_Y, 1.5, 20, 20, 3, ALU)
 pin = ACT_PIN.copy()
-box("brk_base", pin.x, pin.y, -21.5, 38, 39.6, 3, ALU)
+box("brk_spacer", pin.x, pin.y, -20.0 - ACT_DROP/2, 32, 33, ACT_DROP, ALU)
+box("brk_base", pin.x, pin.y, -21.5 - ACT_DROP, 38, 39.6, 3, ALU)
 for ey in (-12, 12):
-    box("brk_ear", pin.x, pin.y + ey, -23 - (BRK_PIN_H + 3)/2, 38, 7.7, BRK_PIN_H + 3, ALU)
+    box("brk_ear", pin.x, pin.y + ey, -23 - ACT_DROP - (BRK_PIN_H + 3)/2, 38, 7.7, BRK_PIN_H + 3, ALU)
 for dx in (-10.15, 10.15):
-    cyl("brk_screw", pin.x + dx, pin.y, -23 - 1.5, 4.25, 3, BOLT, verts=6)
+    cyl("brk_screw", pin.x + dx, pin.y, -23 - ACT_DROP - 1.5, 4.25, 3, BOLT, verts=6)
 # Glideforce LACT4P: motor/gear end at the back pin, tube, chrome rod out to the right plate (rides along as the plate turns)
 hR = PR + rotz(ACTH, STEER_R) + Vector((0, 0, Z_ACTEND))
 d = (hR - pin); Ld = d.length; dn = d.normalized()

@@ -55,3 +55,10 @@ Only one bracket: the rod end bolts straight to the right steering plate.
 
 ## Totals
 Pololu $218.95 + eBay $19.98 + Zoro about $37.07 + Amazon $140.16 = about $416 before tax, plates not included.
+
+## Added 11/30 (fit-check fixes, NOT bought yet)
+| Qty | Part | Where | Price | Status |
+|---|---|---|---|---|
+| 100 pk | 5/16 flat washers, stainless (2 mm, one under each heim instead of the 8 mm spacer) | https://www.walmart.com/ip/744166409 | $6.99 | TO BUY |
+| 10 sets | 1/4-20 x 2 in bolts + nuts + washers (actuator rod end on its 8 mm spacer) | https://www.walmart.com/ip/17549774503 | $14.84 | TO BUY |
+The 8 mm heim spacers (already owned) move under the actuator rod ends; the bracket spacer is a 5 mm standoff + fender washers (owned).

@@ -216,7 +216,7 @@ const PIN={L:50.8, headR:14.3, headT:6.35};
 { const pl=steerPlate(sx,true); pl.position.z=zP; turnPlate.add(pl); }
 turnBlack.add(box(56,100,D.blackT,COL.black,sx*D.fbpU,0,zK+D.blackT/2)); turnBlack.add(suspModule(sx*D.fbpU,0,zK,sx));
 // tie rod stub + actuator end ride on the plate's arm holes (they keep their direction, only the end follows the plate)
-const armP=V(D.arm[0],D.arm[1],0), actP=V(D.acth[0],D.acth[1],0), zt=zP+D.plateT+8+D.heimT/2; // heim rides on an 8 mm spacer
+const armP=V(D.arm[0],D.arm[1],0), actP=V(D.acth[0],D.acth[1],0), zt=zP+D.plateT+2+D.heimT/2; // heim rides on a 2 mm 5/16 washer (11/30 fit check; 8 mm spacer hit the bearing flange)
 // full tie rod: Matt's 200 mm 5/16-24 rod + 2 CF5 heim joints, ~246 mm eye to eye, to a ghosted left steering plate (track 221 mm pivot to pivot)
 const EYE=246, ENG=(D.heimL*2+200-EYE)/2; const tie=new THREE.Group(); G.plate.add(tie);
 for(const [x0,dx] of [[0,-1],[-EYE,1]]){ tie.add(ring(D.heimOD/2,D.heimBore/2,D.heimT,COL.chrome,x0,0,0)); tie.add(rodBetween(V(x0+dx*(D.heimOD/2-1),0,0),V(x0+dx*D.heimL,0,0),D.heimShank/2,COL.chrome));
@@ -225,7 +225,7 @@ tie.add(rodBetween(V(-(D.heimL-ENG),0,0),V(-(EYE-D.heimL+ENG),0,0),D.rodD/2,COL.
 const ghostX=-2*(142.5-D.piv), ghost=new THREE.Group(); G.plate.add(ghost); { const gp=steerPlate(-1,false); gp.position.set(ghostX,0,zP); gp.material=new THREE.MeshStandardMaterial({color:0x9fb7d6,transparent:true,opacity:0.28,depthWrite:false}); ghost.add(gp);
   const gpin=cyl(D.shaftR,PIN.L,0xe0662f,ghostX,0,-PIN.L/2); gpin.material=new THREE.MeshStandardMaterial({color:0xe0662f,transparent:true,opacity:0.22,depthWrite:false}); ghost.add(gpin); }
 const leftEye=V(D.arm[0]-EYE,D.arm[1],zt);
-const act=new THREE.Group(); G.plate.add(act); const ad=V(-224,-195.6,0).normalize(); // 11/18: hole (48,-63), bracket pin x=-176 (PHYSICS.md)
+const act=new THREE.Group(); G.plate.add(act); const ad=V(-229.5,-189.6,0).normalize(); // 11/30: hole (48,-63), bracket pin (-181.5,-252.6) in this frame = frame (-71,-24) (fit check)
 act.add(rodBetween(V(0,0,0),ad.clone().multiplyScalar(118),D.actRod/2,COL.chrome)); act.add(rodBetween(ad.clone().multiplyScalar(114),ad.clone().multiplyScalar(288),D.actTubeR,COL.act,32));
 act.add(cyl(8,14,COL.chrome,0,0,0));
 // ---- every fastener: home spot + its own pull-out direction, dashed line shows where it goes ----
@@ -254,12 +254,12 @@ for(const x of [14.73,-14.73]) place(turnPlate,screw(6,16,0,COL.bolt,true),V(x,0
 const STAND=[]; D.fslots.forEach(([u,v])=>{ const so=ring(5,2.6,STD,COL.rail,sx*u,v,zK+D.blackT+STD/2,24); so.userData.info='standoff'; turnBlack.add(so); STAND.push(so);
   place(turnBlack,screw(5,40,3.5),V(sx*u,v,zK-0.1),UP,60,'m5');
   place(turnPlate,washO(20,5.3,1.2),V(sx*u,v,zP+D.plateT+0.6),DN,28,'m5n'); place(turnPlate,nutO(5,5),V(sx*u,v,zP+D.plateT+3.7),DN,46,'m5n'); });
-// heim: 5/16 x 1-1/2 bolt down through the heim, an 8 mm spacer and the arm hole; nylock under the plate
-place(armF,screw(D.heimBore,38.1,5.4),V(0,0,zt+D.heimT/2+0.1),DN,55,'heim'); place(armF,washO(16,8.2,8),V(0,0,zP+D.plateT+4),V(0,-1,0),38,'hspc',true); place(armF,nutO(D.heimBore,7),V(0,0,zP-3.5),UP,40,'heim');
-// 1/4-20 x 1-1/2 bolt down through the steering plate and the actuator rod end, nylock under it
-place(actF,screw(6.35,38.1,4.5),V(0,0,zP+D.plateT+0.1),DN,55,'act'); place(actF,nutO(6.35,6),V(0,0,zP-24),UP,40,'act');
+// heim: 5/16 x 1-1/2 bolt down through the heim, a 2 mm 5/16 washer and the arm hole; nylock under the plate
+place(armF,screw(D.heimBore,38.1,5.4),V(0,0,zt+D.heimT/2+0.1),DN,55,'heim'); place(armF,washO(16,8.2,2),V(0,0,zP+D.plateT+1),V(0,-1,0),38,'hspc',true); place(armF,nutO(D.heimBore,7),V(0,0,zP-3.5),UP,40,'heim');
+// 1/4-20 x 2 in bolt down through the steering plate, an 8 mm spacer and the actuator rod end, nylock under it (11/30 fit check)
+place(actF,screw(6.35,50.8,4.5),V(0,0,zP+D.plateT+0.1),DN,55,'act'); place(actF,nutO(6.35,6),V(0,0,zP-24),UP,40,'act');
 const SLABS={tnut:'<b>M5 T-nuts</b> x4',slv:'<b>Sleeves 12x5.2x10</b> x4',wsh:'<b>M5 washers</b> x4',m5b:'<b>M5 x 18</b> x4',set:'<b>Set screws</b> x2 (with bearing)',
-  clamp:'<b>Clamp screw</b> (with collar)',m6c:'<b>M6 x 16 flat head</b> x2',m5:'<b>M5 x 40</b> x4',m5n:'<b>Fender washer + nylock</b> x4',heim:'<b>5/16 x 1-1/2 + nylock</b>',hspc:'<b>8 mm spacer</b>',act:'<b>1/4-20 x 1-1/2 + nylock</b>'};
+  clamp:'<b>Clamp screw</b> (with collar)',m6c:'<b>M6 x 16 flat head</b> x2',m5:'<b>M5 x 40</b> x4',m5n:'<b>Fender washer + nylock</b> x4',heim:'<b>5/16 x 1-1/2 + nylock</b>',hspc:'<b>2 mm 5/16 washer</b>',act:'<b>1/4-20 x 2 in + nylock</b> (8 mm spacer under the rod end)'};
 const SST={tnut:'cart',slv:'cart',wsh:'cart',m5b:'cart',set:'cart',clamp:'cart',m6c:'cart',m5:'cart',m5n:'cart',heim:'cart',hspc:'cart',act:'cart'};
 const slabs=Object.entries(SLABS).map(([g,h])=>{ const d=document.createElement('div'); d.className='slab '+(SST[g]||''); d.innerHTML=h; document.getElementById('labs').appendChild(d); return {g,d,f:FAST.filter(f=>f.grp===g)}; });
 // dashed pin axis

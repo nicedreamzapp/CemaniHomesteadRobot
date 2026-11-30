@@ -14,7 +14,7 @@ window.DIMS={
   heimOD:22.23, heimBore:7.94, heimT:11.1, heimL:34.93, heimShank:12.7, heimBoltL:32, rodD:7.94,
   actRet:246, actRear:12, actFront:9, actMotorL:110, actMotorR:20, actTubeR:15.25, actRod:12, actPin:6.35,
   brkW:38, brkD:39.6, brkEar:7.7, brkPinH:29.2, brkPinL:40.4, brkHoles:20.3,
-  pin:[-120,-30], stubL:110,
+  pin:[-71,-24], stubL:110, actDrop:8,   // 11/30 fit check: pin (-71,-24), actuator 8 mm lower
 };
 const CL={t:[-110,228.6,-50],r:560,az:2.45,el:-0.35};
 const CLc={t:[-110,228.6,-35],r:430,az:2.2,el:-0.45};

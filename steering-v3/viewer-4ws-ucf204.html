@@ -19,7 +19,7 @@ body.rec #ctl button, body.rec #bar{display:none}
 #step table.buy{border-collapse:collapse;margin-top:8px;font-size:13px;line-height:1.3;width:100%} #step .bl{max-height:34vh;overflow:auto;margin-top:4px}
 #step table.buy td{padding:2px 6px 2px 0;vertical-align:top;border-top:1px solid #eee} #step table.buy td.q{white-space:nowrap;font-weight:600}
 .chip{display:inline-block;padding:0 6px;border-radius:9px;font-size:12px;font-weight:600;white-space:nowrap}
-.chip.ord,.chip.got{background:#d3f1dd;color:#16773a} .chip.have{background:#e3f1e3;color:#3c6b3c} .chip.hold{background:#fff1c7;color:#8a5d00} .chip.back{background:#e4e4e8;color:#555}
+.chip.ord,.chip.got{background:#d3f1dd;color:#16773a} .chip.have{background:#e3f1e3;color:#3c6b3c} .chip.hold{background:#fff1c7;color:#8a5d00} .chip.back{background:#e4e4e8;color:#555} .chip.buy{background:#fde0e0;color:#b71c1c}
 #step a, #plist a{color:#1f5fb3} .note{color:#777;font-size:12px}
 #labs{position:absolute;inset:0;pointer-events:none;z-index:8;overflow:hidden} #labs svg{position:absolute;inset:0;width:100%;height:100%}
 .lab{position:absolute;background:rgba(255,255,255,.95);border:1px solid #c9ccd2;border-radius:6px;padding:3px 8px;font-size:12.5px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.15)}
@@ -348,7 +348,7 @@ function axle(k,ang,nL,nR){
   const cL=corner(-1,false,nL,root), cR=corner(1,true,nR,root);
   // tie rod: heim joints on top of the two arms (they turn with the plates)
   const armL=V(-(XR-D.piv)-D.arm[0],YAX+D.arm[1],0), armR=V((XR-D.piv)+D.arm[0],YAX+D.arm[1],0);
-  const zt=zP+D.plateT+D.heimSpc+D.heimT/2; // each heim rides on an 8 mm spacer
+  const zt=zP+D.plateT+D.heimSpc+D.heimT/2; // each heim rides on a 2 mm 5/16 washer (11/30 fit check)
   function heim(at,dir){ const g=new THREE.Group(); g.add(ring(D.heimOD/2,D.heimBore/2,D.heimT,COL.chrome,at.x,at.y,zt)); g.add(rodBetween(V(at.x,at.y,zt).addScaledVector(dir,D.heimOD/2-1),V(at.x,at.y,zt).addScaledVector(dir,D.heimL),D.heimShank/2,COL.chrome)); return g; }
   const dir=new THREE.Vector3().subVectors(armR,armL).setZ(0).normalize();
   PAR=cL.off; add(k+'heimL',heim(armL,dir),V(0,0,80)); PAR=cR.off; add(k+'heimR',heim(armR,dir.clone().negate()),V(0,0,80)); PAR=root;
@@ -357,14 +357,15 @@ function axle(k,ang,nL,nR){
   for(const [h,a,c] of [['hbL',armL,cL],['hbR',armR,cR]]){ PAR=c.off; const g=new THREE.Group(); const s=screw(D.heimBore,D.heimBoltL,5); s.position.set(a.x,a.y,zt+D.heimT/2+0.1); const nn=nut(D.heimBore,6); nn.position.set(a.x,a.y,zP-3); g.add(s,nn,ring(8,4.1,D.heimSpc,COL.chrome,a.x,a.y,zP+D.plateT+D.heimSpc/2,24)); add(k+h,g,V(0,0,90)); }
   PAR=root;
   // actuator under the right plate; back pin on a bracket under a short 2020 piece hung under the left side rail
-  const actH=V((XR-D.piv)+D.acth[0],YAX+D.acth[1],zP-6), PX=D.pin[0], PY=D.pin[1], stubZ=-10;
-  const pin=V(PX,PY,stubZ-10-D.brkPinH);
+  const AD=D.actDrop||0; // 11/30 fit check: actuator 8 mm lower (spacer under the rod end and under the bracket)
+  const actH=V((XR-D.piv)+D.acth[0],YAX+D.acth[1],zP-6-AD), PX=D.pin[0], PY=D.pin[1], stubZ=-10;
+  const pin=V(PX,PY,stubZ-10-AD-D.brkPinH);
   const stub=new THREE.Group(); stub.add(rail(D.stubL,'x',-XR+D.stubL/2-10,PY,stubZ)); add(k+'stub',stub,V(0,0,-120));
   const lb=new THREE.Group(); lb.add(box(3,20,20,COL.bolt,-XR+11.5,PY,10)); lb.add(box(20,20,3,COL.bolt,-XR+22,PY,1.5));
   add(k+'lbrk',lb,V(60,0,0));
   { const s1=screw(5,10,3.5); s1.position.set(-XR+13+3.5,PY,10); s1.rotation.set(0,-Math.PI/2,0); add(k+'lsA',s1,V(50,0,0)); }
   { const s2=screw(5,10,3.5); s2.position.set(-XR+24,PY,3); add(k+'lsB',s2,V(0,0,50)); }
-  const brk=new THREE.Group(); const bz=stubZ-10;
+  const brk=new THREE.Group(); const bz=stubZ-10-AD; if(AD) brk.add(box(D.brkW-6,D.brkD-6,AD,COL.bolt,pin.x,pin.y,stubZ-10-AD/2));
   brk.add(box(D.brkW,D.brkD,3,COL.bolt,pin.x,pin.y,bz-1.5));
   brk.add(box(D.brkW,D.brkEar,D.brkPinH+6,COL.bolt,pin.x,pin.y-12,bz-(D.brkPinH+6)/2)); brk.add(box(D.brkW,D.brkEar,D.brkPinH+6,COL.bolt,pin.x,pin.y+12,bz-(D.brkPinH+6)/2));
   add(k+'bracket',brk,V(0,0,-100));
@@ -372,7 +373,7 @@ function axle(k,ang,nL,nR){
   const an=new THREE.Vector3().subVectors(actH,pin).normalize();
   const act=makeAct(pin,actH.clone()); add(k+'actuator',act.o,an.clone().multiplyScalar(-160));
   add(k+'actpinB',cyl(D.actPin/2,D.brkPinL,COL.chrome,pin.x,pin.y,pin.z),V(0,0,-60));
-  PAR=cR.off; { const g=new THREE.Group(); const s=screw(6.35,32,4.5); s.position.set(actH.x,actH.y,zP+D.plateT+0.1); const nn=nut(6.35,6); nn.position.set(actH.x,actH.y,actH.z-10); g.add(s,nn); add(k+'actpinF',g,V(0,0,80)); }
+  PAR=cR.off; { const g=new THREE.Group(); const s=screw(6.35,32+AD,4.5); s.position.set(actH.x,actH.y,zP+D.plateT+0.1); const nn=nut(6.35,6); nn.position.set(actH.x,actH.y,actH.z-10); g.add(s,nn); add(k+'actpinF',g,V(0,0,80)); }
   PAR=null;
   // steering pose: aR = right plate angle (actuator side); the left angle is solved so the tie rod keeps its length
   const oL=V(armL.x-cL.p.x,armL.y-cL.p.y,0), oR=V(armR.x-cR.p.x,armR.y-cR.p.y,0), L0=armR.distanceTo(armL);
@@ -440,7 +441,7 @@ function state(t){
   if(labStep!==n) buildLabels(n);
 }
 // ---- buy list on the card + floating 3D labels + front parts panel ----
-const BUY=window.BUY||[], CHIP={ord:'ordered',got:'bought',have:'have it',hold:'on hold',back:'back, later'};
+const BUY=window.BUY||[], CHIP={ord:'ordered',got:'bought',have:'have it',hold:'on hold',back:'back, later',buy:'to buy'};
 const chip=st=>`<span class="chip ${st}">${CHIP[st]}</span>`;
 const esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function buyHTML(n){ const L=BUY[n]||[]; if(!L.length) return '';

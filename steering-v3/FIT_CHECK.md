@@ -23,3 +23,10 @@ Not on the parts list yet (needed to bolt it together):
 - 1 short 2020 piece, about 4 in (110 mm)
 
 - 11/18: fix applied. Right plate actuator hole moved to (48, -63) in steer-plate-right-fixA.dxf and the cardboard template; bracket pin goes about 54 mm toward the robot center (x = -176). The 3D corner view shows it.
+
+## 11/30 fit-check fixes (applied at Matt's yes)
+A full sweep of both axles (every front/rear angle pair to +-30 deg) found 3 clashes in the design above; all 3 fixes are now in the files:
+1. Heim spacer: the 8 mm spacer let the 5/16 bolt head hit the UCF204 flange past about 18 deg outboard. Now a **2 mm 5/16 flat washer** under each heim (bolt head up, nylock under the plate): 2.8 mm clear at full lock.
+2. Actuator **8 mm lower** (an 8 mm spacer under the rod end, the spare heim spacers fit; an 8 mm spacer under the bracket): the tube touched the underside of its own plate between 12 and 20 deg; now 3.5 mm clear. Rod end bolt is now **1/4-20 x 2 in**.
+3. Bracket pin moved to **(-71, -24)** in frame coordinates (5.5 mm toward its side rail, 6 mm toward its axle; plate frame -181.5, -252.6); the rear one mirrored. The rear actuator (front axle turned 180) hit the front one at every angle (lines 41 mm apart). Now 259 to 338 mm stroke (246 to 346 available), lever about 65 mm, the two actuators clear.
+Plate holes do not change, so the DXFs and the paper template stay as they are. Closest gap anywhere after the fixes: 1.2 mm (heim shank over its plate).

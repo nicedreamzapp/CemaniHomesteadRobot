@@ -15,12 +15,13 @@ window.DIMS={
   // arm hole on the front tab (DXFs), actuator hole on the right plate's back outer corner (11/18)
   arm:[12.5,57.3], acth:[48,-63],
   m5L:18, m5Lf:40,
-  heimOD:22.23, heimBore:7.94, heimT:11.1, heimL:34.93, heimShank:12.7, heimBoltL:38.1, heimSpc:8, rodD:7.94,
+  heimOD:22.23, heimBore:7.94, heimT:11.1, heimL:34.93, heimShank:12.7, heimBoltL:38.1, heimSpc:2, rodD:7.94,   // heimSpc: 2 mm 5/16 washer (11/30 fit check; 8 mm spacer hit the bearing flange past ~18 deg)
   // Glideforce LACT4P (Pololu drawing): gearbox 82 x 42, tube 30.5 OD, rod 20 OD, motor 40 OD x 72 beside the tube
   actRet:246, actRear:12, actFront:9, actGearL:52, actMotorL:72, actMotorR:20, actMotorOff:36, actTubeR:15.25, actRod:20, actPin:6.35,
   brkW:38, brkD:39.6, brkEar:7.7, brkPinH:29.2, brkPinL:40.4, brkHoles:20.3,
-  // bracket pin: x = -65.5 (11/18, was -120), 10.2 in behind the front axle
-  pin:[-65.5,-30], stubL:110,
+  // bracket pin: (-71,-24) (11/30 fit check: was -65.5,-30; the rear actuator (front turned 180) hit the front one). Rear = mirrored.
+  // actDrop: actuator 8 mm lower (8 mm spacer under the rod end and under the bracket) so the tube clears its plate
+  pin:[-71,-24], stubL:110, actDrop:8,
 };
 const CL={t:[-110,228.6,-50],r:560,az:2.45,el:-0.35};
 const CLc={t:[-110,228.6,-35],r:430,az:2.2,el:-0.45};
@@ -43,10 +44,10 @@ window.STEPS=[
  {add:['Lblack','Lso_*','Lm5_*','Lm5n_*'],cam:CL,t:'8. Your <b>black plate</b> (shock, arm and wheel still on it) hangs on <b>4 standoffs</b> (10 + 5 mm = 15 mm): <b>M5 x 40</b> up from below, washer and nylock on top. Front left done.'},
  {add:['R*'],cam:CR,t:'9. <b>Front right</b>: the same parts in the same order. Only the right plate has the extra hole for the actuator.'},
  {add:['heimL','heimR','tierod'],cam:CF,rcam:{t:[0,170,-45],r:750,az:-1.75,el:0.03},t:'10. <b>Tie rod</b>: a CF5 heim joint threaded onto each end of the 5/16-24 rod, about 246 mm eye to eye.'},
- {add:['hbL','hbR'],cam:CF,rcam:{t:[0,170,-45],r:750,az:-1.75,el:0.03},t:'11. A <b>5/16 x 1-1/2 bolt</b> down through each heim, an <b>8 mm spacer</b> and the arm hole on the front of each plate, nylock underneath. Both front wheels now turn together.'},
+ {add:['hbL','hbR'],cam:CF,rcam:{t:[0,170,-45],r:750,az:-1.75,el:0.03},t:'11. A <b>5/16 x 1-1/2 bolt</b> down through each heim, a <b>2 mm 5/16 washer</b> and the arm hole on the front of each plate, nylock underneath. Both front wheels now turn together.'},
  {add:['stub','lbrk','lsA','lsB'],cam:CA,t:'12. <b>Actuator mount</b>: your short 2020 piece (110 mm) under the left side rail, about 10 in behind the front wheels, joined with an L bracket.'},
  {add:['bracket','brkscrew*'],cam:CA,t:'13. <b>Actuator bracket</b> under that piece, about 3 in in from the side rail (moved 2 in toward the middle on 11/18). 2 M5 screws into T-nuts.'},
- {add:['actuator','actpinB','actpinF'],cam:CF,rcam:{t:[0,170,-45],r:750,az:-1.75,el:0.03},t:'14. <b>Actuator</b>: back end on the bracket pin, rod end bolts to the back corner of the right plate (1/4-20 bolt, nylock). It pushes the right wheel; the tie rod moves the left.'},
+ {add:['actuator','actpinB','actpinF'],cam:CF,rcam:{t:[0,170,-45],r:750,az:-1.75,el:0.03},t:'14. <b>Actuator</b>: back end on the bracket pin, rod end bolts under the back corner of the right plate on an 8 mm spacer (1/4-20 x 2 in bolt, nylock). The bracket sits on an 8 mm spacer too. It pushes the right wheel; the tie rod moves the left.'},
  {add:['BRinrail'],cam:{t:[110,-228.6,-30],r:480,az:-1.2,el:-0.8},t:'15. <b>Back corners</b> (later, not bought yet): the <b>exact same corner as the front</b>, turned around. Back right first: a short <b>2020 rail</b> 64 mm from the side rail.'},
  {add:['BRtn_*','BRflg','BRfb_*'],cam:{t:[110,-228.6,-30],r:400,az:-1.2,el:-0.8},t:'16. <b>4 T-nuts</b>, the <b>UCF204 bearing</b> under both rails and its <b>4 M5 bolts</b>, same as the front.'},
  {add:['BRshaft','BRplate','BRcol','BRm6_*'],cam:{t:[110,-228.6,-50],r:450,az:-1.2,el:-0.7},t:'17. <b>Clevis pin</b>, <b>steering plate</b> and <b>clamp collar</b>. The arm hole points toward the middle of the robot, where the back tie rod goes.'},
@@ -81,11 +82,11 @@ window.STEPS=[
   const heim=(b,p)=>[it('CF5 heim joints, 5/16-24 RH female','B0C9Y6S5CP',2,S('got',b),{at:p+'heimL'}),
     it('Tie rod 5/16-24 x 200 mm','arrives Nov 30 - Dec 4',1,S('got',b),{at:p+'tierod'})];
   const hb=(b,p)=>[it('5/16 x 1-1/2 bolts + nylocks','heim to plate, B0CJQ3PWF5',2,S('got',b),{at:p+'hbL',lab:'5/16 x 1-1/2 + nylock'}),
-    it('Heim spacers 8.2 ID x 16 OD x 8','one under each heim, B0CBJGC6TK',2,S('got',b))];
+    it('5/16 flat washers (2 mm)','one under each heim, replaces the 8 mm spacer',2,S('buy',b))];
   const stub=(b,p)=>[it('2020 actuator stub','110 mm',1,S('have',b),{at:p+'stub'}),it('2020 L bracket','20 x 20',1,S('have',b)),it('M5 drop-in T-nuts','2020 slot',2,S('got',b))];
   const bkt=(b,p)=>[it('Glideforce LA-LD bracket (pin included)','Pololu 2314',1,S('ord',b),Object.assign({},BRK,{at:p+'bracket',lab:'LA-LD bracket'})),it('M5 drop-in T-nuts','2020 slot',2,S('got',b))];
   const act=(b,p)=>[it('Glideforce LACT4P-12V-10 actuator','246-346 mm, 4 in stroke, pot feedback',1,S('ord',b),Object.assign({},ACT,{at:p+'actuator',lab:'LACT4P actuator'})),
-    it('1/4-20 x 1-1/2 bolt + nylock','rod end to the plate, B081FDPMXS',1,S('got',b),{at:p+'actpinF'})];
+    it('1/4-20 x 2 in bolt + nylock','rod end + 8 mm spacer to the plate',1,S('buy',b),{at:p+'actpinF'})];
   const F=false, K=true;
   const corner=(b,p,side)=>[...rails(b,p),...tn(b,p),...brg(b,p),...fb(b,p),...pin(b,p),...plate(b,p,side),...col(b,p),...black(b,p)];
   window.BUY=[[],rails(F,'L'),tn(F,'L'),brg(F,'L'),fb(F,'L'),pin(F,'L'),plate(F,'L','left'),col(F,'L'),black(F,'L'),
@@ -108,7 +109,9 @@ window.STEPS=[
         ['20 pk','M6 x 16 flat head (collar to steering plate, 2 per corner)','B09Y5PLLGD','$7.99'],
         ['2','CF5 heim joints, 5/16 bore, 5/16-24 RH female, jam nuts','B0C9Y6S5CP','$9.99'],
         ['1','Tie rod 5/16-24 x 7.9 in (200 mm), arrives Nov 30 - Dec 4','','$7.89'],
-        ['5 pk','Heim spacers 8.2 ID x 16 OD x 8 (one under each heim)','B0CBJGC6TK','$9.99'],
+        ['5 pk','Heim spacers 8.2 ID x 16 OD x 8 (now 1 under each actuator rod end; heims use 2 mm washers)','B0CBJGC6TK','$9.99'],
+        ['100 pk','5/16 flat washers, 2 mm (one under each heim, 11/30 fit check)','walmart.com/ip/744166409','$6.99'],
+        ['10 sets','1/4-20 x 2 in bolts + nuts + washers (actuator rod end on its 8 mm spacer, 11/30 fit check)','walmart.com/ip/17549774503','$14.84'],
         ['1 kit','5/16 x 1-1/2 bolts + nylocks (heim joints to the steering plates)','B0CJQ3PWF5','$21.99'],
         ['10 sets','1/4-20 x 1-1/2 bolts + nylocks (actuator rod end to the right plate)','B081FDPMXS','$6.99'],
         ['1','Fgruh M5 screw assortment (spare, optional)','','$9.99']]},

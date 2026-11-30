@@ -78,3 +78,10 @@ Warnings for the collar choice (these change the design):
 - Verified: **$258.91** (4 UCF204-12 bearings $39.96, 2nd actuator $194.88, 2nd bracket $24.07).
 - Collar x4: $361.24 for Option C (verified), so verified total with collars is **$620.15**. Option A or B price is UNVERIFIED.
 - Still UNVERIFIED and excluded from the total: laser-cut plates x4, shafts x4, heim joint 2-pack, 2020 rails/stubs/cross pieces, L brackets, M5/M6/5/16/1/4 fasteners, T-nuts, step sleeves.
+
+## Added 11/30 (fit-check fixes, NOT bought yet)
+| Qty | Part | Where | Price | Status |
+|---|---|---|---|---|
+| 100 pk | 5/16 flat washers, stainless (2 mm, one under each heim instead of the 8 mm spacer) | https://www.walmart.com/ip/744166409 | $6.99 | TO BUY |
+| 10 sets | 1/4-20 x 2 in bolts + nuts + washers (actuator rod end on its 8 mm spacer) | https://www.walmart.com/ip/17549774503 | $14.84 | TO BUY |
+The 8 mm heim spacers (already owned) move under the actuator rod ends; the bracket spacer is a 5 mm standoff + fender washers (owned).
