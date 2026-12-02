@@ -15,20 +15,20 @@ Watch Cemani in action:
 </p>
 
 
-### Autonomous AI-Powered Tank Platform
+### Autonomous AI-Powered Homestead Rover
 
 ![Status](https://img.shields.io/badge/Status-Robot_Brain_Live-green?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Claude_+_YOLOv8_+_Depth_AI-purple?style=for-the-badge)
 ![Power](https://img.shields.io/badge/Power-24V_LiFePO4_1kW-orange?style=for-the-badge)
 ![Control](https://img.shields.io/badge/Control-Text_From_Phone-blue?style=for-the-badge)
 
-**What this is:** the firmware, server, browser UI and Python code for a four-hub-motor tank robot I built for my homestead. It is for hobbyists who want a working reference for a Teensy, ESP32, Jetson and Node.js robot with network-bridged control. It is not a plug-and-play product, and you need the hardware listed below to use most of it.
+**What this is:** the firmware, server, browser UI and Python code for a four-hub-motor rover I built for my homestead. It is for hobbyists who want a working reference for a Teensy, ESP32, Jetson and Node.js robot with network-bridged control. It is not a plug-and-play product, and you need the hardware listed below to use most of it.
 
 **Text it commands from your phone. It drives itself, avoids obstacles, detects 601 objects, builds 3D maps, and texts you back.**
 
-**Status, November 2026:** the original tank drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame is built and front-steering parts are ordered. The reBot arms in the render below are a plan; they are not bought yet.
+**Status, December 2026:** the original rover drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame is built, the first Glideforce steering actuator is here, and the Cytron motor driver arrives December 9. The reBot arms in the render below are a plan; they are not bought yet.
 
-A 1kW, four-hub-motor tank robot for a homestead, with its own firmware, a WebSocket control server, a browser command center, and a Jetson "brain" that turns text messages into obstacle-checked moves.
+A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket control server, a browser command center, and a Jetson "brain" that turns text messages into obstacle-checked moves.
 
 [Demo](#demo) | [Quick Start](#quick-start) | [What I Built](#what-i-built) | [Robot Brain](#robot-brain) | [3D Mapping](#3d-mapping) | [AI Vision](#ai-vision) | [Architecture](#architecture) | [Hardware](#hardware) | [Roadmap](#roadmap)
 
@@ -44,13 +44,13 @@ A 1kW, four-hub-motor tank robot for a homestead, with its own firmware, a WebSo
 
 ![Command Center](docs/command-center.png)
 
-*Real-time web interface: dual PTZ cameras with AI object detection, 3D LIDAR point cloud, and tank drive*
+*Real-time web interface: dual PTZ cameras with AI object detection, 3D LIDAR point cloud, and skid-steer drive*
 
 </div>
 
 <a id="demo"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-banner.svg" width="100%" alt="01. Demo. Four videos of the real robot"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-r1.svg" width="100%" alt="Firewood cart. 1kW tank platform pulling a loaded metal cart around the homestead. Four videos. A mobility test, a maneuverability test and a speed test, plus the firewood cart."></picture>
+<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s01-r1.svg" width="100%" alt="Firewood cart. 1kW rover pulling a loaded metal cart around the homestead. Four videos. A mobility test, a maneuverability test and a speed test, plus the firewood cart."></picture>
 
 https://github.com/user-attachments/assets/6a05e239-ce66-46ee-b951-474730370bfe
 
@@ -215,7 +215,7 @@ Depth Anything V2        Laser Point Cloud
 
 
 <a id="architecture"></a>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-banner.svg" width="100%" alt="05. Architecture and hardware. Five devices, one tank"></picture>
+<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-banner.svg" width="100%" alt="05. Architecture and hardware. Five devices, one rover"></picture>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s05-r1.svg" width="100%" alt="4 hub motors, 1kW total. 4x ZLLG80ASM250, 250W each. 24V LiFePO4 8S. 720Wh. ~80 lbs. 100+ lbs payload tested."></picture>
 
 ```
@@ -368,7 +368,7 @@ If you add new secrets while working on your fork, put them in a file that match
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s07-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s07-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/61ce90c1bf3f9d8507fdeb313be577c897b16150/assets/readme/s07-r1.svg" width="100%" alt="Rebuild in progress. Longer 2020 frame and front-wheel steering to stop the shudder in turns. Next. IMU upgrade, RealSense D455, auto-docking. License. Hardware CERN-OHL-S-2.0, software GPL-3.0-or-later, docs and media CC-BY-SA-4.0."></picture>
 
 ### Working Now
-- [x] Tank drive with Xbox controller + web joystick
+- [x] Skid-steer drive with Xbox controller + web joystick
 - [x] Dual PTZ camera streaming with depth overlay
 - [x] 601-class AI object detection (YOLOv8 + TensorRT)
 - [x] 360° LIDAR with 3D point cloud visualization
