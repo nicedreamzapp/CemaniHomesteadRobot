@@ -14,6 +14,12 @@ Watch Cemani in action:
   <em>▶ Watch the demo on YouTube</em>
 </p>
 
+### Stock room demo
+
+[![Cemani robot picks a part in my stock room](https://img.youtube.com/vi/CEWrMeE71RA/maxresdefault.jpg)](https://www.youtube.com/watch?v=CEWrMeE71RA)
+
+<em>Cemani lines up with four wheel steering, raises the back arm on its lift, picks a part from a labeled bin and drops it into a kit box (a planning animation of the design).</em>
+
 
 ### Autonomous AI-Powered Homestead Rover
 
