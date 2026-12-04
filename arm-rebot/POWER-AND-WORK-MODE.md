@@ -13,7 +13,7 @@ The intended work cycle is:
 
 `approach → stop → position wheels/chassis → stabilize → deploy/work → stow/latch → travel`
 
-This is the baseline architecture for planting, weeding, picking, and other homestead tasks. It avoids making high-speed mobile manipulation a requirement.
+This is the baseline architecture for Cemani's main job loop: the front arm plants seeds in the bed, and the back arm later harvests what grew from those seeds. It avoids making high-speed mobile manipulation a requirement.
 
 ## Power budget
 
@@ -52,7 +52,16 @@ The planned four-wheel steering is valuable for positioning Cemani at a work sit
 
 **Important geometry distinction:** changing wheel angles does not, by itself, widen the support footprint. The current frame plan lists an 18 in wheelbase and about 21 in outside-tire width. A wider support footprint would require the wheel contact points to move outward mechanically, not merely rotate through steering.
 
-Steering should therefore be treated primarily as a way to place the chassis and wheels optimally relative to the work, not as a substitute for outriggers or a wider track.
+### What steering actually does to the footprint (checked against `steering-v3/PHYSICS.md`)
+
+Each wheel sits 111.5 mm outboard of its kingpin, directly beside it. Steering therefore swings each tire's contact patch around its kingpin on a 111.5 mm arc. At the full 30° steering angle:
+
+- each patch moves about **15 mm inward** (111.5 × (1 − cos 30°)), so the side-to-side stance gets slightly *narrower*;
+- each patch moves about **56 mm forward or back** (111.5 × sin 30°), and because the tie rod turns both wheels on an axle the same way, one patch goes forward while the other goes back. The axle's tipping line skews, but its middle does not move.
+
+So with this linkage, **wheels pointed straight give the widest stance Cemani has.** Steering cannot be used as an active stability system that spreads the wheels when both arms reach to one side. It can only change wheel *positions* within that small arc, never outward past straight-ahead. A real wider stance would need separate hardware (outriggers or a track-widening mechanism), which is not in the plan.
+
+Steering should therefore be treated as a way to place the chassis close to the work and in the right orientation, then return the wheels to straight (or near straight) before loaded arm work, not as a substitute for outriggers or a wider track.
 
 ## Stationary holding and steering sequence
 
@@ -70,6 +79,8 @@ Therefore, the intended sequence is:
 This sequence must be tested on the completed front and rear steering systems. A separate mechanical parking brake or other fail-safe restraint may still be needed, especially on slopes or if arm forces can move the chassis.
 
 ## Load stability when the arms work
+
+Arm placement (from `arm-rebot/README.md`): arm 1 sits on the front low box, arm 2 on the back of the tall box top, about 200 mm behind the middle of the robot and 130 mm right of centre.
 
 When both arms work on the same side, the combined load can shift the center of gravity laterally and create a tipping moment. When an arm reaches forward or backward, it can also create a longitudinal tipping moment. The direction and size of the risk depend on both arm bases, their poses, payloads, chassis mass distribution, and ground slope.
 
@@ -106,6 +117,7 @@ Before driving, the controller should verify or require confirmation that:
 - Arms stay folded and mechanically secured during normal travel.
 - Arm manipulation is a stop-and-work operation, not a high-speed driving operation.
 - Four-wheel steering is used to maneuver and position the chassis close to the target, including crab alignment where useful.
+- Wheels go back to straight (or near straight) before loaded arm work, because straight is the widest stance; steering narrows the track slightly.
 - Steering angle alone does not widen the support footprint; the stability benefit comes mainly from better chassis placement and shorter arm reach.
 - The arms share the existing 24 V battery bus in the planned design, with separate protection for each arm, subject to electrical compatibility and current-capacity checks.
 - Work mode must account for combined arm loads, chassis suspension motion, and stationary holding behavior.
