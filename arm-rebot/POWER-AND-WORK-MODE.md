@@ -112,6 +112,22 @@ Before driving, the controller should verify or require confirmation that:
 - no arm is carrying a loose object;
 - the steering and drive systems are in the travel configuration.
 
+## Back arm lift mast (added December 4, 2026)
+
+Arm 2 (the harvesting arm) rides a platform on a vertical 4040 rail mounted to the back of the tall box, instead of sitting on a fixed plate. A lead screw carries the platform up and down, with the motor on top of the mast. The mast stands about 3 ft above the tall box top, with two braces from near its top down to the back corners of the tall box.
+
+| Driving: platform down | Working: platform raised 2 ft | Side |
+|---|---|---|
+| ![mast down](renders/cemani-mast-down.jpg) | ![mast up](renders/cemani-mast-up.jpg) | ![mast side](renders/cemani-mast-side.jpg) |
+
+- **Why:** the back arm can reach from bed level up to roughly 6 ft (tall tomatoes, trellised beans, fruit trees) without a bigger arm.
+- **Tipping:** tipping comes mainly from how far the arm reaches out, not how high it sits. Raising the arm at a stop adds little static risk; height matters most when driving, braking or on a slope.
+- **Rule:** the platform goes up only in work mode, after the rover has stopped, and returns to the bottom before Cemani drives.
+- **Stiffness (rough, to verify):** the arm at full reach with 1.5 kg puts about 25 N·m of bending on the mast. A 3 ft 4040 flexes on the order of 1.5 mm under that, and the braces make it much stiffer. Carriage play (V-wheels or linear rail) matters more for precision than rail flex.
+- **Holding:** a lead screw holds the platform at height with the power off, so it cannot slide down on its own.
+
+Script: `render/render_cemani_mast.py` (`MAST=down|up`, `LIFT=` raise in mm). Concept only: mast length, carriage, screw and motor are not sized or chosen yet.
+
 ## Decisions recorded
 
 - Arms stay folded and mechanically secured during normal travel.
@@ -120,6 +136,7 @@ Before driving, the controller should verify or require confirmation that:
 - Wheels go back to straight (or near straight) before loaded arm work, because straight is the widest stance; steering narrows the track slightly.
 - Steering angle alone does not widen the support footprint; the stability benefit comes mainly from better chassis placement and shorter arm reach.
 - The arms share the existing 24 V battery bus in the planned design, with separate protection for each arm, subject to electrical compatibility and current-capacity checks.
+- The back arm rides a platform on a braced 4040 lift mast (about 3 ft of travel); it rises only at a stop and returns to the bottom before driving.
 - Work mode must account for combined arm loads, chassis suspension motion, and stationary holding behavior.
 
 ## Validation checklist before loaded autonomous work
@@ -133,5 +150,7 @@ Before driving, the controller should verify or require confirmation that:
 - [ ] Test conservative static loads and arm poses on level ground before any slope or autonomous loaded test.
 - [ ] Measure suspension/chassis movement during arm operation and decide whether a work-mode restraint is needed.
 - [ ] Design and test positive mechanical transport latches for both arms.
+- [ ] Size the lift mast: 4040 length, brace layout, carriage type, lead screw and motor; measure deflection and play with the arm at full reach and full height.
+- [ ] Re-run the tipping check with the back arm at full height, including braking and slope cases.
 
 This page records the agreed design direction. It does not certify a safe payload, safe slope, or safe autonomous manipulation envelope.
