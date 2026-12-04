@@ -26,7 +26,7 @@ Watch Cemani in action:
 
 **Text it commands from your phone. It drives itself, avoids obstacles, detects 601 objects, builds 3D maps, and texts you back.**
 
-**Status, December 2026:** the original rover drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame is built, the first Glideforce steering actuator is here, and the Cytron motor driver arrives December 9. The reBot arms in the render below are a plan; they are not bought yet.
+**Status, December 2026:** the original rover drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame is built, the first Glideforce steering actuator is here, and the Cytron motor driver arrives December 9. Next on the buy list: two Seeed reBot B601-DM arms, one low for weeding and one high for picking fruit ([arm plans](arm-rebot/)).
 
 A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket control server, a browser command center, and a Jetson "brain" that turns text messages into obstacle-checked moves.
 
@@ -36,7 +36,7 @@ A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket 
 
 ![Cemani plan: 4-wheel steering and two reBot arms, each doing its own job](arm-rebot/renders/cemani-4ws-arm-iso.jpg)
 
-*Render of the planned build (steering ordered, arms not bought yet).*
+*Render of the planned build: steering ordered, two reBot arms planned next ([arm plans](arm-rebot/)).*
 
 ---
 
@@ -405,7 +405,7 @@ Cemani is getting real steering on the front wheels to stop the shudder skid ste
 - [ ] Patrol route scheduling (time-based rounds)
 
 ### Future Vision
-- [ ] Robotic arm (scoop poop, pour chicken feed, grab objects)
+- [ ] Robotic arms: two reBot B601-DM planned, see [arm-rebot](arm-rebot/) (scoop poop, pour chicken feed, grab objects)
 - [ ] Dog walking with leash tension control
 - [ ] Chicken coop automation (feeding, door open/close)
 - [ ] Voice commands via phone

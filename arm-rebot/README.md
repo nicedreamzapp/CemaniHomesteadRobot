@@ -1,4 +1,4 @@
-# Two reBot B601-DM arms on Cemani (plan, not bought yet)
+# Two reBot B601-DM arms on Cemani (planned, next on the buy list)
 
 Arm 1 sits on the front low box (unchanged, plate below). Arm 2 sits on the back of the tall box top, across the two black
 top rails (its plate is TBD). Each arm does its own job on its own: arm 1 works low and out front (weeding, picking things up near the
@@ -8,6 +8,14 @@ Arm: Seeed reBot Arm B601-DM (open source, github.com/Seeed-Projects/reBot-DevAr
 4.7 kg, 1.5 kg rated payload, 767 mm reach with gripper, 24 V (runs off Cemani's 24 V LiFePO4 on its own breaker),
 USB-CAN board to the Jetson Orin Nano. ROS2, LeRobot, Python SDK all marked done in their repo (checked 11/18/2026).
 Assembled bundle $1,658 each, so $3,316 for two; Star Arm 102 leader arm (for teaching it jobs) $200 separate.
+
+## Power
+Both arms run straight off Cemani's 24 V LiFePO4 8S pack, no wall adapter needed (Seeed ships the arm without one).
+- Seeed rates each arm at DC 24 V, 10 A, so up to about 240 W per arm and 480 W for both at peak.
+- A full 8S LiFePO4 pack sits at about 29.2 V. The DM-J4310 motors want 15 to 32 V (they drop out of enable outside that),
+  so the whole charge range fits. The DM-J4340P limits are not published in English yet; confirm from Damiao's manual before first power-up.
+- Each arm gets its own breaker and an XT30 lead off the 24 V bus (the kit's XT30 2+2 power board splits it).
+- The Star Arm 102 leader arm (for teaching) runs on its own 12 V 2 A adapter.
 
 ## Mounting plate (arm 1, front low box)
 `rebot-mount-plate.dxf` (made by `make_arm_plate.py`), preview `rebot-mount-plate.png`.
