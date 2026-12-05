@@ -59,10 +59,6 @@ I'm building it this week from the 2020 pieces off the current robot. I'll add p
 
 ## Where everything goes
 
-![The whole robot](robot.jpg)
-
-![Top removed](inside.jpg)
-
 **Bottom deck (the heavy stuff):** a 3/16 in aluminum plate on the cross rails.
 
 - **2 batteries,** DC HOUSE 12V 30Ah LiFePO4 wired in series for 24V. Each is 7.1 × 3.0 × 6.5 in. They stand side by side in the middle, strapped down.
@@ -80,15 +76,9 @@ I'm building it this week from the 2020 pieces off the current robot. I'll add p
 
 ## The corners
 
-![One front corner](corner.jpg)
-
 The corners are drawn from photos of the current robot, and each wheel module stays exactly as it is. A black plate bolts under the frame, and two black side plates hang from it. A double swing arm pivots at their bottom and reaches out toward the end of the robot to the hub motor's axle. A coil-over shock sits at an angle between the side plates, from the top plate down to the arm near the axle.
 
 At the front, the steering pivot goes between the frame and the black plate (see [the steering plan](../README.md#front-steering)). At the back, a spacer of the same height keeps the robot level.
-
-| Turning left, from above | From the side |
-|---|---|
-| ![From above](above.jpg) | ![From the side](side.jpg) |
 
 ## Steering assist
 

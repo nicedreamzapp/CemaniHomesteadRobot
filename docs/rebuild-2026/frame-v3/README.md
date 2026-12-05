@@ -2,7 +2,7 @@
 
 The frame as rebuilt in November 2026: a low box in front, and a tall box over the back with two black rails on top. All four wheels steer (decided November 16, 2026). The front gets built first, the back after.
 
-![Whole robot](iso.jpg)
+![Whole robot, all four wheels on the same bearing](assembly/built-4ws.jpg)
 
 ## Measurements (taken with a tape on the real frame)
 
@@ -51,11 +51,7 @@ Turning circle: about 8.8 ft with front steering only, about 5.9 ft with all fou
 
 No cutting, welding or drilling: the plates are laser cut, and the shafts are bought cut to length. Sizes for the collar, shaft and plates get confirmed once the bearings arrive and are measured. See `assembly/FIT_CHECK.md`.
 
-The older eared-bearing design is replaced. Pictures below are the frame itself.
-
-| Side | From above |
-|---|---|
-| ![Side](side.jpg) | ![Top](top.jpg) |
+The older eared-bearing design is replaced.
 
 Detail and order status: [steering-v3/PARTS-ORDERED.md](../../../steering-v3/PARTS-ORDERED.md), [FIT_CHECK.md](../../../steering-v3/FIT_CHECK.md), [PHYSICS.md](../../../steering-v3/PHYSICS.md), corner view [corner-cart.html](../../../steering-v3-view/corner-cart.html), plate DXFs [steering-v3-view/plates/](../../../steering-v3-view/plates/).
 
