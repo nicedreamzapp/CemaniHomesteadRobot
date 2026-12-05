@@ -43,6 +43,6 @@ Seeed's own arm model; both poses were solved from the same URDF so the grippers
 
 ![Cemani with 4-wheel steering and two reBot arms](renders/cemani-mast-side.jpg)
 
-| Lift down | Lift up |
-|---|---|
-| ![lift down for driving](renders/cemani-mast-down.jpg) | ![lift up](renders/cemani-mast-up.jpg) |
+| Lift down | Lift up | 4-wheel steering |
+|---|---|---|
+| ![lift down for driving](renders/cemani-mast-down.jpg) | ![lift up](renders/cemani-mast-up.jpg) | ![top view, front and rear wheels both steering](renders/cemani-4ws-top.jpg) |
