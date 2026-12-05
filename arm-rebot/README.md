@@ -45,4 +45,4 @@ Seeed's own arm model; both poses were solved from the same URDF so the grippers
 
 | Side | Front | Top |
 |---|---|---|
-| ![side](renders/cemani-4ws-arm-side.jpg) | ![front](renders/cemani-4ws-arm-front.jpg) | ![top](renders/cemani-4ws-arm-top.jpg) |
+| ![side](renders/cemani-4ws-arm-side.jpg) | ![front](renders/cemani-4ws-arm-front.jpg) | ![lift up](renders/cemani-mast-up.jpg) |
