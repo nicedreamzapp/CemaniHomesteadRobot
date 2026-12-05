@@ -14,11 +14,11 @@ Watch Cemani in action:
   <em>▶ Watch the demo on YouTube</em>
 </p>
 
-### Stock room demo
+### Order filling demo
 
-[![Cemani robot picks a part in my stock room](https://img.youtube.com/vi/CEWrMeE71RA/maxresdefault.jpg)](https://www.youtube.com/watch?v=CEWrMeE71RA)
+[![Cemani robot fills an order: picks a V5 kit by bin code](https://img.youtube.com/vi/p0yB2sWFANU/hqdefault.jpg)](https://www.youtube.com/watch?v=p0yB2sWFANU)
 
-<em>Cemani lines up with four wheel steering, raises the back arm on its lift, picks a part from a labeled bin and drops it into a kit box (a planning animation of the design).</em>
+<em>An order comes in, the pick list shows the bin codes, and Cemani drives the aisle with four wheel steering, raises its lift, picks the XL V5 (A2), the Hubble (B21) and the pick tool (E10) into the kit tray, then sets the full tray on the packing bench for a person to box up (a planning animation of the current build).</em>
 
 
 ### Autonomous AI-Powered Homestead Rover
