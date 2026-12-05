@@ -41,8 +41,8 @@ robot, arm 1 on its plate on the front low box pulling a weed from a low garden 
 picking an apple off a branch up high, each on its own job. Made by `render/render_cemani_with_arm.py` from the frame v3 model and
 Seeed's own arm model; both poses were solved from the same URDF so the grippers land on the weed and the apple.
 
-![Cemani with 4-wheel steering and two reBot arms](renders/cemani-4ws-arm-iso.jpg)
+![Cemani with 4-wheel steering and two reBot arms](renders/cemani-mast-side.jpg)
 
 | Side | Front | Top |
 |---|---|---|
-| ![side](renders/cemani-4ws-arm-side.jpg) | ![front](renders/cemani-4ws-arm-front.jpg) | ![lift up](renders/cemani-mast-up.jpg) |
+| ![lift down for driving](renders/cemani-mast-down.jpg) | ![lift up](renders/cemani-mast-up.jpg) |

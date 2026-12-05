@@ -40,7 +40,7 @@ A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket 
 
 ---
 
-![Cemani plan: 4-wheel steering and two reBot arms, each doing its own job](arm-rebot/renders/cemani-4ws-arm-iso.jpg)
+![Cemani plan: 4-wheel steering and two reBot arms, each doing its own job](arm-rebot/renders/cemani-mast-side.jpg)
 
 *Render of the planned build: steering ordered, two reBot arms planned next ([arm plans](arm-rebot/)).*
 
