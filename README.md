@@ -4,7 +4,7 @@
 
 Watch Cemani in action:
 
-[![Watch Cemani in action](https://img.youtube.com/vi/T_mInSw7k_I/maxresdefault.jpg)](https://www.youtube.com/watch?v=T_mInSw7k_I)
+[![Watch Cemani fill an order](https://img.youtube.com/vi/p0yB2sWFANU/maxresdefault.jpg)](https://www.youtube.com/watch?v=p0yB2sWFANU)
 
 <p align="center">
   <a href="https://youtu.be/NWnGvvdvRik">
