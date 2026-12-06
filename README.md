@@ -4,7 +4,9 @@
 
 Watch Cemani in action:
 
-[![Watch Cemani fill an order](https://img.youtube.com/vi/p0yB2sWFANU/maxresdefault.jpg)](https://www.youtube.com/watch?v=p0yB2sWFANU)
+[![Cemani homestead robot](https://img.youtube.com/vi/0qXQJy85foM/hqdefault.jpg)](https://www.youtube.com/watch?v=0qXQJy85foM)
+
+<em>Real build footage and the stock room.</em>
 
 <p align="center">
   <a href="https://youtu.be/NWnGvvdvRik">
