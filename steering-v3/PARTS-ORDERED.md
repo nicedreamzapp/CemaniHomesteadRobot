@@ -21,7 +21,7 @@ Only one bracket: the rod end bolts straight to the right steering plate.
 ## Zoro (about $37.07, ORDERED 11/18/2026, Zoro order WB5666745153)
 | Qty | Part | Part number | Price | Status |
 |---|---|---|---|---|
-| 2 | Ruland face-mount clamp collar, 3/4 in bore, 40 OD x 15 wide, 2 tapped M6 face holes | Ruland FHT-MCL-12E-F, Zoro G708673879 | $25.58 | ORDERED |
+| 2 | Ruland face-mount clamp collar, 3/4 in bore, 40 OD x 15 wide, 2 tapped M6 face holes | Ruland FHT-MCL-12E-F, Zoro G708673879 | $25.58 | BACKORDERED, Zoro est. ship 12/3/2026 (email 11/19) |
 | 2 | Clevis pin 3/4 x 2 in, steel (the kingpin) | Zoro G3393796 | $9.50 | ORDERED |
 | 1 | M5 nylock nuts, stainless, 50 pack | Zoro | $1.99 | ORDERED |
 
