@@ -16,13 +16,6 @@ Watch Cemani in action:
   <em>▶ Watch the demo on YouTube</em>
 </p>
 
-### Order filling demo
-
-[![Cemani robot fills an order: picks a V5 kit by bin code](https://img.youtube.com/vi/p0yB2sWFANU/hqdefault.jpg)](https://www.youtube.com/watch?v=p0yB2sWFANU)
-
-<em>An order comes in, the pick list shows the bin codes, and Cemani drives the aisle with four wheel steering, raises its lift, picks the XL V5 (A2), the Hubble (B21) and the pick tool (E10) into the kit tray, then sets the full tray on the packing bench for a person to box up (a planning animation of the current build).</em>
-
-
 ### Autonomous AI-Powered Homestead Rover
 
 ![Status](https://img.shields.io/badge/Status-Robot_Brain_Live-green?style=for-the-badge)
@@ -34,7 +27,7 @@ Watch Cemani in action:
 
 **Text it commands from your phone. It drives itself, avoids obstacles, detects 601 objects, builds 3D maps, and texts you back.**
 
-**Status, December 2026:** the original rover drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame is built, the first Glideforce steering actuator is here, and the Cytron motor driver arrives December 9. Next on the buy list: two Seeed reBot B601-DM arms, one low for weeding and one high for picking fruit ([arm plans](arm-rebot/)).
+**Status, December 2026:** the original rover drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame is built, and the Glideforce steering actuator and Cytron motor driver are both here. The last steering part, the Ruland collars from Zoro, is still on backorder. Next on the buy list: two Seeed reBot B601-DM arms, one low for weeding and one high for picking fruit ([arm plans](arm-rebot/)).
 
 A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket control server, a browser command center, and a Jetson "brain" that turns text messages into obstacle-checked moves.
 
