@@ -16,6 +16,13 @@ Watch Cemani in action:
   <em>▶ Watch the demo on YouTube</em>
 </p>
 
+### Interactive 3D plan
+
+**[Open the Cemani 3D plan](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/)** (spin it, steer it, works on a phone)
+
+<em>Note: this is our first plan. There are definitely some discrepancies with the frame, and we have not completed the four wheel steering yet, so you will most likely see some changes.</em>
+
+
 ### Autonomous AI-Powered Homestead Rover
 
 ![Status](https://img.shields.io/badge/Status-Robot_Brain_Live-green?style=for-the-badge)
