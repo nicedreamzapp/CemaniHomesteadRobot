@@ -5,7 +5,7 @@ Read this BEFORE proposing any part. Matt: "every part is accounted for." Matt c
 ## 1. Power
 | Part | Spec | Feeds |
 |---|---|---|
-| 2x LiFePO4 12V 30Ah (DC HOUSE 2-pack) | in series = 24V, 720Wh, mounted low | everything |
+| 2x LiFePO4 12V 30Ah (DC HOUSE 2-pack) | in series = 24V (25.6V nominal), about 768Wh, mounted low | everything |
 | Breakers | 2x 40A (one per ZLAC driver) + 1x 50A (battery bar) | drive power |
 | 5V buck (Matt: x2; repo lists 1) | 25W 5A, waterproof AUTOMOTIVE | repo: Teensy, ESP32, logic. Matt 11/17: cameras run off 5V |
 | 12V buck | KInuoxj 20A 240W DC-DC 24/36/48V to 12V, IP68, built-in fuse + over-current/short/heat protection (Amazon B0CS2KJSKS, Matt found it 11/18) | repo: "Cameras, accessories"; Matt 11/17: reserved for the 12V PIR motion sensors (old README: "Industrial PIR Sensor, 100-200ft, 12V, wake system"), never hooked up; now shared with the steering actuator, fuse each branch |
