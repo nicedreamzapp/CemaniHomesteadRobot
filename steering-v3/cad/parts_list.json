@@ -24,25 +24,25 @@
   "source": "buy",
   "note": "20x20 corner bracket, 3 mm, simplified (no screw holes)"
  },
- "tnut_M6_dropin_2020": {
+ "tnut_m5_2020": {
   "qty": 8,
   "source": "buy",
-  "note": "drop-in M6 for 2020 B-type 6 mm slot (simplified section)"
+  "note": "standard M5 drop-in T-nut for 2020 (simplified section)"
  },
- "step_sleeve_12x6.4x12": {
+ "step_sleeve_12od_5p2id": {
   "qty": 8,
   "source": "buy",
-  "note": "12 OD (11.7 modelled) / 6.4 ID / 12 long"
+  "note": "12 OD x 5.2 ID x 12 L aluminium (10 L is safer if the ear is under 12)"
  },
- "washer_M6": {
+ "washer_m5": {
   "qty": 8,
   "source": "buy",
-  "note": "M6 flat 18 OD"
+  "note": "M5 flat 10 OD"
  },
- "bolt_M6x30_SHCS": {
+ "m5x18_bearing_bolt": {
   "qty": 8,
   "source": "buy",
-  "note": "ISO 4762"
+  "note": "ISO 4762 socket head"
  },
  "ucf204-12_housing": {
   "qty": 2,
@@ -64,25 +64,25 @@
   "source": "buy",
   "note": "comes with bearing"
  },
- "shaft_3-4in": {
+ "clevis_pin_3-4x2-1-2_cut": {
   "qty": 2,
   "source": "buy",
-  "note": "3/4 in x 49.4 mm"
+  "note": "3/4 x 2-1/2 clevis pin, grip 57.5, cut to 52.0 under head"
  },
- "COLLAR_PLACEHOLDER_not_picked": {
-  "qty": 2,
-  "source": "placeholder",
-  "note": "3/4 bore, 44 flange, 16 tall; not chosen yet"
- },
- "collar_clamp_screw_PLACEHOLDER": {
-  "qty": 2,
-  "source": "placeholder",
-  "note": "comes with collar"
- },
- "collar_bolt_M5x12_flathead_PLACEHOLDER": {
+ "clamp_collar_3-4_double_split_half": {
   "qty": 4,
-  "source": "placeholder",
-  "note": "size set when collar is picked"
+  "source": "buy",
+  "note": "3/4 double-split clamp collar, 1-1/2 OD x 1/2 wide (2 halves = 1 collar); drill + tap 1 x M5 per half"
+ },
+ "collar_clamp_screw_M5x22": {
+  "qty": 4,
+  "source": "buy",
+  "note": "comes with the collar"
+ },
+ "collar_to_plate_M5x12_flathead": {
+  "qty": 4,
+  "source": "buy",
+  "note": "locks the plate to the collar (torque + holds the plate up); countersunk under the plate"
  },
  "steering_plate_left": {
   "qty": 1,
@@ -119,10 +119,15 @@
   "source": "have",
   "note": "8 in tire, 56 wide, fit envelope only"
  },
- "bolt_5-16x1.25_hex": {
+ "bolt_5-16x1.5_hex": {
   "qty": 2,
   "source": "buy",
-  "note": "5/16 x 1-1/4"
+  "note": "5/16 x 1-1/2 (1-1/4 too short with the 8 mm spacer)"
+ },
+ "heim_spacer_5-16x8": {
+  "qty": 2,
+  "source": "buy",
+  "note": "5/16 ID x 16 OD x 8 mm spacer (or washer stack): lifts the heim clear of the plate and the M5 nuts"
  },
  "nylock_5-16": {
   "qty": 2,
@@ -167,7 +172,12 @@
  "tie_rod_5-16-24": {
   "qty": 1,
   "source": "have",
-  "note": "cut the 200 mm rod to 146 mm"
+  "note": "Matt's 200 mm rod, uncut: 246.0 eye to eye, 11.9 mm into each heim"
+ },
+ "jam_nut_5-16-24": {
+  "qty": 2,
+  "source": "buy",
+  "note": "come with the heims"
  },
  "actuator_LACT4P_body": {
   "qty": 1,

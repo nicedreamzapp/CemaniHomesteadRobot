@@ -44,8 +44,9 @@ const pm=new THREE.PMREMGenerator(R); S.environment=pm.fromScene(new RoomEnviron
 S.add(new THREE.HemisphereLight(0xffffff,0x333844,0.9)); const dl=new THREE.DirectionalLight(0xffffff,1.6); dl.position.set(400,-600,900); S.add(dl);
 const cam=new THREE.PerspectiveCamera(30,1,1,20000); cam.up.set(0,0,1); const ctl=new OrbitControls(cam,cv); ctl.enableDamping=true;
 const grid=new THREE.GridHelper(1200,24,0x3a404c,0x2a2f38); grid.rotation.x=Math.PI/2; grid.position.z=-229; S.add(grid);
+const SAN=k=>k.replace(/[\[\]\.:\/\s]/g,''); for(const key of ['types','colors']){ const o=window.CAD[key]||{}; for(const k of Object.keys(o)) o[SAN(k)]=o[k]; }
 const P=window.CAD.parts; const b64=s=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u.buffer;};
-const typeOf=n=>{ // node name -> part type key in parts_list
+const typeOf=n=>{ if(window.CAD.types&&window.CAD.types[n]) return window.CAD.types[n]; // node name -> part type key in parts_list
   const keys=Object.keys(P).sort((a,b)=>b.length-a.length); const low=n.toLowerCase();
   const map=[['inboard_rail','2020_inboard_rail'],['cross_piece','2020_cross_piece'],['side_rail','2020_side_rail_front_portion'],['cross_rail','2020_cross_rail_265'],['l_bracket','2020_L_bracket'],['actuator_stub_2020','2020_actuator_stub'],
    ['tnut','tnut_M6_dropin_2020'],['step_sleeve','step_sleeve_12x6.4x12'],['washer_m6','washer_M6'],['bolt_m6','bolt_M6x30_SHCS'],['housing','ucf204-12_housing'],['zerk','ucf204_zerk'],['insert','ucf204-12_insert'],['set_screw','ucf204_set_screw'],

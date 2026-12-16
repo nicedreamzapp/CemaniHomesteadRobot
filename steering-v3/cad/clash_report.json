@@ -1,0 +1,221 @@
+{
+ "straight": {
+  "kin": {
+   "aR": 0,
+   "aL": 0.0,
+   "stroke": 269.0115425032911,
+   "tieL": 246.0,
+   "engage": 11.930000000000007
+  },
+  "clashes": [
+   [
+    "L_screw_M5x25_0",
+    "L_shock_module_envelope",
+    53.4
+   ],
+   [
+    "L_screw_M5x25_1",
+    "L_shock_module_envelope",
+    53.4
+   ],
+   [
+    "L_screw_M5x25_2",
+    "L_shock_module_envelope",
+    50.9
+   ],
+   [
+    "L_screw_M5x25_3",
+    "L_shock_module_envelope",
+    50.9
+   ],
+   [
+    "R_screw_M5x25_0",
+    "R_shock_module_envelope",
+    53.4
+   ],
+   [
+    "R_screw_M5x25_1",
+    "R_shock_module_envelope",
+    53.4
+   ],
+   [
+    "R_screw_M5x25_2",
+    "R_shock_module_envelope",
+    50.9
+   ],
+   [
+    "R_screw_M5x25_3",
+    "R_shock_module_envelope",
+    50.9
+   ]
+  ],
+  "clear": {
+   "tire_vs_frame": [
+    45.394495811717086,
+    "L_wheel_8in_hub_motor_envelope",
+    "L_UCF204-12_housing"
+   ],
+   "tire_vs_actuator": [
+    98.89273089511451,
+    "R_wheel_8in_hub_motor_envelope",
+    "actuator_LACT4P_rod"
+   ]
+  }
+ },
+ "+30": {
+  "kin": {
+   "aR": 30.0,
+   "aL": 33.92040589742588,
+   "stroke": 304.841858051372,
+   "tieL": 246.0,
+   "engage": 11.930000000000007
+  },
+  "clashes": [
+   [
+    "L_screw_M5x25_0",
+    "L_shock_module_envelope",
+    53.4
+   ],
+   [
+    "L_screw_M5x25_1",
+    "L_shock_module_envelope",
+    53.4
+   ],
+   [
+    "L_screw_M5x25_2",
+    "L_shock_module_envelope",
+    50.9
+   ],
+   [
+    "L_screw_M5x25_3",
+    "L_shock_module_envelope",
+    50.9
+   ],
+   [
+    "R_screw_M5x25_0",
+    "R_shock_module_envelope",
+    53.4
+   ],
+   [
+    "R_screw_M5x25_1",
+    "R_shock_module_envelope",
+    53.4
+   ],
+   [
+    "R_screw_M5x25_2",
+    "R_shock_module_envelope",
+    50.9
+   ],
+   [
+    "R_screw_M5x25_3",
+    "R_shock_module_envelope",
+    50.9
+   ]
+  ],
+  "clear": {
+   "tire_vs_frame": [
+    32.60071264992394,
+    "L_wheel_8in_hub_motor_envelope",
+    "frame_side_rail_L_front_portion"
+   ],
+   "tire_vs_actuator": [
+    59.8691215803631,
+    "L_wheel_8in_hub_motor_envelope",
+    "actuator_LACT4P_body"
+   ],
+   "actuator_vs_frame": [
+    0.024999999999994464,
+    "actuator_LACT4P_body",
+    "actuator_rear_pin_6.35"
+   ],
+   "actuator_vs_right_corner": [
+    0.9999999999999929,
+    "actuator_LACT4P_rod",
+    "R_steering_plate_right"
+   ],
+   "tie_vs_everything": [
+    1.4999999999999571,
+    "tie_heim_CF5_left",
+    "L_heim_spacer_5-16"
+   ]
+  }
+ },
+ "-30": {
+  "kin": {
+   "aR": -30.0,
+   "aL": -26.962256457443058,
+   "stroke": 258.2122352256238,
+   "tieL": 246.0,
+   "engage": 11.930000000000007
+  },
+  "clashes": [
+   [
+    "L_screw_M5x25_0",
+    "L_shock_module_envelope",
+    53.4
+   ],
+   [
+    "L_screw_M5x25_1",
+    "L_shock_module_envelope",
+    53.4
+   ],
+   [
+    "L_screw_M5x25_2",
+    "L_shock_module_envelope",
+    50.9
+   ],
+   [
+    "L_screw_M5x25_3",
+    "L_shock_module_envelope",
+    50.9
+   ],
+   [
+    "R_screw_M5x25_0",
+    "R_shock_module_envelope",
+    53.4
+   ],
+   [
+    "R_screw_M5x25_1",
+    "R_shock_module_envelope",
+    53.4
+   ],
+   [
+    "R_screw_M5x25_2",
+    "R_shock_module_envelope",
+    50.9
+   ],
+   [
+    "R_screw_M5x25_3",
+    "R_shock_module_envelope",
+    50.9
+   ]
+  ],
+  "clear": {
+   "tire_vs_frame": [
+    33.63171498386107,
+    "R_wheel_8in_hub_motor_envelope",
+    "R_UCF204-12_housing"
+   ],
+   "tire_vs_actuator": [
+    98.89273089511443,
+    "R_wheel_8in_hub_motor_envelope",
+    "actuator_LACT4P_rod"
+   ],
+   "actuator_vs_frame": [
+    0.024999999999992393,
+    "actuator_LACT4P_body",
+    "actuator_rear_pin_6.35"
+   ],
+   "actuator_vs_right_corner": [
+    0.9999999999999929,
+    "actuator_LACT4P_rod",
+    "R_steering_plate_right"
+   ],
+   "tie_vs_everything": [
+    1.4999999999999674,
+    "tie_heim_CF5_right",
+    "R_heim_spacer_5-16"
+   ]
+  }
+ }
+}

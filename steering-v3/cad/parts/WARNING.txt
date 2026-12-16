@@ -1,0 +1,10 @@
+WARNING: STILL IN THE BUILD PHASE. PLEASE DON'T BUILD FROM THESE YET.
+
+I haven't built or tested this steering on the real robot yet. These part files are
+my working design, and parts of it may change once I put it together. They also don't
+match the parts I ordered on 11/18 yet (Ruland collar, 15 mm standoffs, M5 x 40 screws).
+
+I don't recommend anyone build or use these until you've completely thought it through
+yourself, or wait for me to build it first and post how it went.
+
+More: steering-v3/cad/README.md

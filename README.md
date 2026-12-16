@@ -94,7 +94,7 @@ Everything below is in this repo, grouped by assembly. The steering CAD is expla
 
 | Assembly | Files | What it is |
 |---|---|---|
-| Front axle steering (2 corners + tie rod + actuator) | [`steering-v3/cad/front_steering_assembly.step`](steering-v3/cad/front_steering_assembly.step) | STEP assembly of an earlier build (collar not picked yet, M6 bearing bolts), every solid named, straight-ahead pose. It does not match the parts ordered 11/18. Browser view: [`viewer.html`](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3/cad/viewer.html), part list: [`parts_list.json`](steering-v3/cad/parts_list.json), renders: [`renders/`](steering-v3/cad/renders/) |
+| Front axle steering (2 corners + tie rod + actuator) | [`steering-v3/cad/`](steering-v3/cad/README.md): [`front_steering_assembly.step`](steering-v3/cad/front_steering_assembly.step), `.glb`/`.stl`, [`parts/`](steering-v3/cad/parts/) (40 part STEPs + 2 plate DXFs), [`build_front_cad.py`](steering-v3/cad/build_front_cad.py) | Full STEP assembly (clevis-pin build, November 16), one STEP per part and the script that builds them. **Still in the build phase, and it does not match the parts ordered 11/18 yet** (Ruland collar, 15 mm standoffs, M5 x 40). Browser view: [`viewer.html`](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3/cad/viewer.html), part list: [`parts_list.json`](steering-v3/cad/parts_list.json), renders: [`renders/`](steering-v3/cad/renders/) |
 | Steering plates | [`steer-plate-left-fixA.dxf`](steering-v3-view/plates/steer-plate-left-fixA.dxf), [`steer-plate-right-fixA.dxf`](steering-v3-view/plates/steer-plate-right-fixA.dxf) | Laser-cut outlines, ¼ in aluminum. Printable test template: [`make_template.py`](steering-v3-view/template/make_template.py), [`make_template_pdf.py`](steering-v3-view/template/make_template_pdf.py) |
 | Frame v3 + 4-wheel steering geometry | [`cemani_frame_v3.py`](docs/rebuild-2026/frame-v3/model/cemani_frame_v3.py), [`callouts.py`](docs/rebuild-2026/frame-v3/model/callouts.py) | Blender script that builds the frame v3 model and renders it (see [frame v3](docs/rebuild-2026/frame-v3/README.md#model)) |
 | Arms | [`rebot-mount-plate.dxf`](arm-rebot/rebot-mount-plate.dxf), [`make_arm_plate.py`](arm-rebot/make_arm_plate.py) | Arm 1 mounting plate (laser cut). Arm 2 rides the lift mast instead |
@@ -104,7 +104,7 @@ Everything below is in this repo, grouped by assembly. The steering CAD is expla
 
 **Not in the repo yet, plainly:**
 - There is no single CAD file (STEP or STL) of the whole current robot. The current whole robot (frame, 4-wheel steering, lift mast, both arms, wiring, shell) is built in code for the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html) and has not been exported as CAD.
-- The front steering's per-part STEP files, its .glb/.stl exports and the build script listed in [CAD-README](docs/rebuild-2026/frame-v3/assembly/CAD-README.md) are not checked in yet; only the full front assembly STEP is.
+- The front steering CAD does not match the parts ordered 11/18 yet (Ruland collar, 15 mm standoffs, M5 x 40 screws).
 - No rear axle CAD yet (it will be a copy of the front), and no CAD for the lift mast or the arm 2 platform.
 
 
