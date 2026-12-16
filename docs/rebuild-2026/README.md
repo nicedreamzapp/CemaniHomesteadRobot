@@ -1,8 +1,8 @@
-# Cemani rebuild, October 2026: longer frame and front steering
+# Cemani rebuild, 2026: longer frame and 4-wheel steering
 
-> **Current design, November 2026: [Front steering v3](#front-steering-v3-nov-2026).** Frame v3 (built 11/11) replaced frame v2.
+> **Current design:** the [Cemani 3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html) shows the whole robot as planned now: frame v3, 4-wheel steering, the 4040 lift mast on the back end and both reBot arms. The steering hardware is below: [Steering v3](#steering-v3-nov-2026-front-axle-first-then-the-rear). Frame v3 (built 11/11) replaced frame v2.
 
-## Front steering v3 (Nov 2026)
+## Steering v3 (Nov 2026): front axle first, then the rear
 
 Each front corner turns on a UCF204-12 flange bearing (¾ in bore) bolted under the side rail and a short inboard 2020 rail (M5 x 18 screws, 12 x 5.2 sleeves, T-nuts). A ¾ x 2 in clevis pin is the kingpin. Under the bearing sits a ¼ in 6061 steering plate (98 x 167 mm), and a Ruland FHT-MCL-12E-F clamp collar under the plate locks the pin to it with 2 countersunk M6 x 16 screws. The existing black shock plate hangs under the steering plate on 15 mm standoffs with M5 x 40 screws, fender washers and nylocks, so the black plate, shock, arms and hub motor swivel together.
 

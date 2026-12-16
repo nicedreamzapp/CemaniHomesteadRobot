@@ -80,7 +80,7 @@ This sequence must be tested on the completed front and rear steering systems. A
 
 ## Load stability when the arms work
 
-Arm placement (from `arm-rebot/README.md`): arm 1 sits on the front low box, arm 2 on the back of the tall box top, about 200 mm behind the middle of the robot and 130 mm right of centre.
+Arm placement (from `arm-rebot/README.md`): arm 1 sits on the front low box, and arm 2 rides the lift mast at the back end of the tall box (see below).
 
 When both arms work on the same side, the combined load can shift the center of gravity laterally and create a tipping moment. When an arm reaches forward or backward, it can also create a longitudinal tipping moment. The direction and size of the risk depend on both arm bases, their poses, payloads, chassis mass distribution, and ground slope.
 
@@ -127,6 +127,8 @@ Arm 2 (the harvesting arm) rides a platform on a vertical 4040 rail mounted to t
 - **Holding:** a lead screw holds the platform at height with the power off, so it cannot slide down on its own.
 
 Script: `render/render_cemani_mast.py` (`MAST=down|up`, `LIFT=` raise in mm). Concept only: mast length, carriage, screw and motor are not sized or chosen yet.
+
+**Update, December 14, 2026 (3D plan):** the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html) now uses a T8 lead screw with a 40 mm lead for the lift, at 400 mm/s. A lead that fast may back-drive when unpowered, so the "Holding" point above needs checking: it may need a brake or a powered hold. The 3D page also adds a travel lock: for driving, the lift goes down and arm 2's gripper clamps the 4040 rail.
 
 ## Decisions recorded
 

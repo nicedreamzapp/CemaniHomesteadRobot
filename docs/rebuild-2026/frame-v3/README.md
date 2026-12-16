@@ -1,5 +1,7 @@
 # Frame v3: the rebuilt frame with 4-wheel steering
 
+> **Status:** frame v3 is the frame on the robot. The renders and GIFs on this page are from November 2026, before the lift mast and arms were added; the current whole robot is on the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html).
+
 The frame as rebuilt in November 2026: a low box in front, and a tall box over the back with two black rails on top. All four wheels steer (decided November 16, 2026). The front gets built first, the back after.
 
 ![Whole robot, all four wheels on the same bearing](assembly/built-4ws.jpg)
@@ -17,7 +19,7 @@ The frame as rebuilt in November 2026: a low box in front, and a tall box over t
 | Outside tire to outside tire | 21 in |
 | Tires | 8 in |
 
-## Front steering (v3, November 2026)
+## Steering (v3, November 2026): front axle first
 
 ![4-wheel steering in action](assembly/steering-4ws.gif)
 
@@ -31,7 +33,7 @@ The front stack is 54 mm deep. Front steering goes in first; the back corners st
 
 ![It builds itself, step by step](assembly/build-4ws.gif)
 
-**Interactive build:** [watch it build itself, part by part](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/archive/frame-v3-assembly/viewer-4ws-ucf204.html?real). Every step shows the parts it adds, how many, and whether to buy them. "Front parts list" opens the whole front shopping list. Side by side with photos of the real robot: [compare page](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/archive/frame-v3-assembly/compare-real.html).
+**Interactive build (archived, older frame):** [watch it build itself, part by part](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/archive/frame-v3-assembly/viewer-4ws-ucf204.html?real). Every step shows the parts it adds, how many, and whether to buy them. "Front parts list" opens the whole front shopping list. Side by side with photos of the real robot (archived): [compare page](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/archive/frame-v3-assembly/compare-real.html).
 
 ![Buy list on each step](assembly/step-buy-labels.jpg)
 
@@ -59,7 +61,7 @@ The earlier 11/11 version of this page (eared KFL001 bearing, flat thrust washer
 
 ## Parts list
 
-Current: [steering-v3/PARTS-ORDERED.md](../../../steering-v3/PARTS-ORDERED.md). `PARTS.md` in this folder is the full 4-wheel steering list; `plates/` here is the old 11/11 design.
+Current: [steering-v3/PARTS-ORDERED.md](../../../steering-v3/PARTS-ORDERED.md). `PARTS.md` in this folder is the full 4-wheel steering list. Current plate DXFs: [steering-v3-view/plates/](../../../steering-v3-view/plates/).
 See `PARTS.md`: the front first, in buying order.
 
 ## Model

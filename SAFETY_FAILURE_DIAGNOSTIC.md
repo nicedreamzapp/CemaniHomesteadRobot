@@ -1,4 +1,7 @@
 # CRITICAL SAFETY FAILURE DIAGNOSTIC
+
+> **Status:** history. Incident analysis from January 2026 (Xbox controller failsafe, firmware v4.0.0), on the original rover before the 2026 rebuild. Kept as a record; the safety lessons still apply.
+
 ## Xbox Controller Failsafe Failure Analysis
 ### Date: January 25, 2026 — operator hand injury during testing (no stitches, close call)
 

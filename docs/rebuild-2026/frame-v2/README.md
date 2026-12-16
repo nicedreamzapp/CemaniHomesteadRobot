@@ -1,5 +1,7 @@
 # Frame v2: stiffer, 3 levels, room for steering
 
+> **Status:** history. This is the October 25, 2026 frame plan. It was replaced by [frame v3](../frame-v3/README.md) (built November 11, 2026), and the steering became 4-wheel steering. The current robot is on the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html).
+
 October 25, 2026. This is the second pass at the rebuild frame. The first pass (in the [rebuild plan](../README.md)) got the length right. This one makes it stiff enough for front steering and pulling a cart, puts the batteries low, and gives every board a set spot.
 
 I'm building it this week from the 2020 pieces off the current robot. I'll add photos of the real frame when it's together.
@@ -8,7 +10,7 @@ I'm building it this week from the 2020 pieces off the current robot. I'll add p
 
 ## Goals
 
-- **Steering instead of tank turns.** Skid steer drags the tires sideways and shakes the whole robot. The front wheels will steer and the back wheels will roll.
+- **Steering instead of skid-steer turns.** Skid steer drags the tires sideways and shakes the whole robot. The front wheels will steer and the back wheels will roll.
 - **Steady.** The heavy parts go low and in the middle, on a wide stance.
 - **Same parts.** It's all the 2020 extrusion, gussets and brackets I already have.
 - **More personality.** The top plate is a flat, clean base for an R2-D2 style head later.

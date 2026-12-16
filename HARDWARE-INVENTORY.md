@@ -28,6 +28,7 @@ Lesson (git): hobby DROK bucks blew 4 Teensys + 3 ESP32s (~$190). Automotive gra
 | Teensy 4.1 | main controller, Modbus master, safety watchdogs, wireless flashing via ESP32 |
 | ESP32 | Teensy Serial1; WiFiMulti (home / work / phone hotspot) + Bluepad32 |
 | Xbox controller (also 8BitDo Ultimate 5.1) | Bluetooth to ESP32, processed first every loop |
+| Screw-terminal breakout boards for the Teensy 4.1 and the ESP32 | already bought (Matt 11/29); do not buy again |
 
 ## 4. Sensors
 | Part | Connection |
@@ -55,7 +56,9 @@ Lesson (git): hobby DROK bucks blew 4 Teensys + 3 ESP32s (~$190). Automotive gra
 - 2020 extrusion frame v3 (built 11/11), aluminum plates, spare 2020 pieces + 7 L brackets
 - ~80 lb, 100+ lb payload tested
 
-## 8. Front steering (the only NEW parts, carts 11/17, not bought yet)
+## 8. Steering (4-wheel; front axle ordered 11/18)
+> Update, December 2026: the front axle parts were ordered 11/18 (status in [steering-v3/PARTS-ORDERED.md](steering-v3/PARTS-ORDERED.md)). The Glideforce actuator and a Cytron MDD10A motor driver (screw terminals, no soldering) are here; the Ruland collars from Zoro are on backorder. The cart notes below are from 11/17 and 11/18, kept for history; the Pololu Dual G2 driver named there was dropped because it needs soldering.
+
 - Pololu: Glideforce LACT4P-12V-10 actuator (pot feedback + limit switches) + bracket 2314
 - eBay: 2x UCF204-12 bearings. Zoro: 2 Ruland collars, 2 clevis pins 3/4x2, M5 nylocks
 - Amazon: 14 hardware items (screws, T-nuts, washers, sleeves, standoffs, heims, tie rod, spacers, bolts)
@@ -75,5 +78,6 @@ Lesson (git): hobby DROK bucks blew 4 Teensys + 3 ESP32s (~$190). Automotive gra
 ## Planned / not on the robot (from old READMEs, don't treat as owned)
 Bought but not hooked up (Matt 11/17): new long-range antenna, motion (PIR) detectors meant to wake everything.
 IR night camera (Arducam, bought), siren, strobe, bear-spray servo, 2x OpenArm, ESP32 high-gain antenna, outdoor AP / mesh.
+Arms now planned: 2x Seeed reBot B601-DM (being supplied for Cemani, not on the robot yet); see [arm-rebot/](arm-rebot/).
 
 Power figures in the repo: only motors (24V, 6A rated / 18A peak, 250W each) and ZLAC (20-48V in) from the maker PDFs; load estimates idle ~5W, cameras streaming ~15W, driving ~400W. Everything else: not recorded.

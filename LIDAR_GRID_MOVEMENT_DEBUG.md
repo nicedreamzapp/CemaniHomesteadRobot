@@ -1,5 +1,7 @@
 # LIDAR 3D Grid Movement Bug - Debug Log
 
+> **Status:** history. Debug log from December 2025 for the command center's 3D LIDAR grid, on the original rover before the 2026 rebuild. Kept as a record of that session, not current work.
+
 ## The Problem
 The LIDAR 3D grid is supposed to move under the robot when the robot drives (robot-centric view where robot stays at center and world moves around it). **The grid does NOT visually move** even though all internal values show it should be moving.
 
