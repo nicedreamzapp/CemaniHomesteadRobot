@@ -2,6 +2,14 @@
 
 # Cemani Homestead Robot
 
+## [Explore Cemani in 3D &rarr;](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html)
+
+**[Open the Cemani 3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html)** is the best way to explore the build: the whole robot as it is planned now, with 4-wheel steering, the 4040 lift mast on the back end, both reBot arms (play the handoff, control them yourself, lock them for travel), the real wiring and the plexi shell. Spin it, tap any part, works on a phone.
+
+<em>Note: this is our first plan. There are definitely some discrepancies with the frame, and we have not completed the four wheel steering yet, so you will most likely see some changes.</em>
+
+[3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html) | [Parts list](https://nicedreamzwholesale.com/robot-parts/) | [Docs](#docs) | [CAD files](#cad-files) | [Wiring guide](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/wiring/)
+
 Watch Cemani in action:
 
 [![Cemani homestead robot](https://img.youtube.com/vi/0qXQJy85foM/hqdefault.jpg)](https://www.youtube.com/watch?v=0qXQJy85foM)
@@ -16,13 +24,6 @@ Watch Cemani in action:
   <em>▶ Watch the demo on YouTube</em>
 </p>
 
-### Interactive 3D plan
-
-**[Open the Cemani 3D plan](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/)** (spin it, steer it, works on a phone)
-
-<em>Note: this is our first plan. There are definitely some discrepancies with the frame, and we have not completed the four wheel steering yet, so you will most likely see some changes.</em>
-
-
 ### Autonomous AI-Powered Homestead Rover
 
 ![Status](https://img.shields.io/badge/Status-Robot_Brain_Live-green?style=for-the-badge)
@@ -34,17 +35,17 @@ Watch Cemani in action:
 
 **Text it commands from your phone. It drives itself, avoids obstacles, detects 601 objects, builds 3D maps, and texts you back.**
 
-**Status, December 2026:** the original rover drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame is built, and the Glideforce steering actuator and Cytron motor driver are both here. The last steering part, the Ruland collars from Zoro, is still on backorder. Next on the buy list: two Seeed reBot B601-DM arms, one low for weeding and one high for picking fruit ([arm plans](arm-rebot/)).
+**Status, December 2026:** the original rover drives, detects, maps and takes text commands (videos below). It is now mid-rebuild: the new 2020 frame (v3) is built, and the 4-wheel steering starts with the front axle. The Glideforce steering actuator and Cytron motor driver are both here; the last front steering part, the Ruland collars from Zoro, is still on backorder. The rear axle copies the front. Two Seeed reBot B601-DM arms are being supplied for Cemani: the front arm plants seeds, and the back arm, on a 4040 lift mast, harvests what grew from them ([arm plans](arm-rebot/)). Parts list: [nicedreamzwholesale.com/robot-parts](https://nicedreamzwholesale.com/robot-parts/).
 
 A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket control server, a browser command center, and a Jetson "brain" that turns text messages into obstacle-checked moves.
 
-[Demo](#demo) | [Quick Start](#quick-start) | [What I Built](#what-i-built) | [Robot Brain](#robot-brain) | [3D Mapping](#3d-mapping) | [AI Vision](#ai-vision) | [Architecture](#architecture) | [Hardware](#hardware) | [Roadmap](#roadmap)
+[Demo](#demo) | [Docs](#docs) | [CAD files](#cad-files) | [Quick Start](#quick-start) | [What I Built](#what-i-built) | [Robot Brain](#robot-brain) | [3D Mapping](#3d-mapping) | [AI Vision](#ai-vision) | [Architecture](#architecture) | [Hardware](#hardware) | [Roadmap](#roadmap)
 
 ---
 
 ![Cemani plan: 4-wheel steering and two reBot arms, each doing its own job](arm-rebot/renders/cemani-mast-side.jpg)
 
-*Render of the planned build: steering ordered, two reBot arms planned next ([arm plans](arm-rebot/)).*
+*Concept render from December 4, 2026: 4-wheel steering and the back arm's lift mast ([arm plans](arm-rebot/)). The current version is the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html).*
 
 ---
 
@@ -55,6 +56,53 @@ A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket 
 *Real-time web interface: dual PTZ cameras with AI object detection, 3D LIDAR point cloud, and skid-steer drive*
 
 </div>
+
+<a id="docs"></a>
+
+## Docs
+
+**The build now**
+- [Cemani 3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html): the whole robot as planned now (start here)
+- [Parts list](https://nicedreamzwholesale.com/robot-parts/) and [hardware inventory](HARDWARE-INVENTORY.md) (every part on the robot now)
+- [Wiring guide](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/wiring/): one tab per component, real photos, every wire
+- [Arms: two reBot B601-DM](arm-rebot/README.md) and [power, work mode and the lift mast](arm-rebot/POWER-AND-WORK-MODE.md)
+
+**Frame and 4-wheel steering (2026 rebuild)**
+- [Rebuild overview](docs/rebuild-2026/README.md), [frame v3](docs/rebuild-2026/frame-v3/README.md), [frame v3 parts](docs/rebuild-2026/frame-v3/PARTS.md)
+- Steering: [what is ordered](steering-v3/PARTS-ORDERED.md), [front axle parts](steering-v3/PARTS-FRONT.md), [all 4 corners](steering-v3/PARTS-4WS.md), [fit check](steering-v3/FIT_CHECK.md), [physics](steering-v3/PHYSICS.md)
+- Steering CAD notes: [CAD-README](docs/rebuild-2026/frame-v3/assembly/CAD-README.md), [measurement check](docs/rebuild-2026/frame-v3/assembly/CHECK.md); copies kept with frame v3: [fit check](docs/rebuild-2026/frame-v3/assembly/FIT_CHECK.md), [front parts](docs/rebuild-2026/frame-v3/assembly/PARTS-FRONT.md), [all 4 corners](docs/rebuild-2026/frame-v3/assembly/PARTS-4WS.md)
+- Tools: [live 3D steering corner](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3-view/corner-cart.html), [buy list](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3-view/buy-list.html), [steering plate template](steering-v3-view/template/)
+
+**Software**
+- [Quick start](#quick-start), [setup and placeholders](#setup-configure-these-before-running), [camera relay](mac-camera-relay/README.md)
+
+**Project**
+- [Contributing](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [security](SECURITY.md), [credits](CREDITS.md), [license](LICENSE)
+
+**History** (kept as a record, not the current design)
+- [Frame v2 plan](docs/rebuild-2026/frame-v2/README.md) (October 2026), [LIDAR grid debug log](LIDAR_GRID_MOVEMENT_DEBUG.md) (December 2025), [safety failure diagnostic](SAFETY_FAILURE_DIAGNOSTIC.md) (January 2026), [archived steering viewers](docs/archive/README.md) (November 2026, old frame)
+
+<a id="cad-files"></a>
+
+## CAD files
+
+Everything below is in this repo, grouped by assembly.
+
+| Assembly | Files | What it is |
+|---|---|---|
+| Front axle steering (2 corners + tie rod + actuator) | [`steering-v3/cad/front_steering_assembly.step`](steering-v3/cad/front_steering_assembly.step) | Full STEP assembly, every solid named and colored, straight-ahead pose. Browser view: [`viewer.html`](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3/cad/viewer.html), part list: [`parts_list.json`](steering-v3/cad/parts_list.json), renders: [`renders/`](steering-v3/cad/renders/) |
+| Steering plates | [`steer-plate-left-fixA.dxf`](steering-v3-view/plates/steer-plate-left-fixA.dxf), [`steer-plate-right-fixA.dxf`](steering-v3-view/plates/steer-plate-right-fixA.dxf) | Laser-cut outlines, ¼ in aluminum. Printable test template: [`make_template.py`](steering-v3-view/template/make_template.py), [`make_template_pdf.py`](steering-v3-view/template/make_template_pdf.py) |
+| Frame v3 + 4-wheel steering geometry | [`cemani_frame_v3.py`](docs/rebuild-2026/frame-v3/model/cemani_frame_v3.py), [`callouts.py`](docs/rebuild-2026/frame-v3/model/callouts.py) | Blender script that builds the frame v3 model and renders it (see [frame v3](docs/rebuild-2026/frame-v3/README.md#model)) |
+| Arms | [`rebot-mount-plate.dxf`](arm-rebot/rebot-mount-plate.dxf), [`make_arm_plate.py`](arm-rebot/make_arm_plate.py) | Arm 1 mounting plate (laser cut). Arm 2 rides the lift mast instead |
+| Arms on the robot (renders) | [`render_cemani_mast.py`](arm-rebot/render/render_cemani_mast.py), [`render_cemani_with_arm.py`](arm-rebot/render/render_cemani_with_arm.py), [`urdf_arm.py`](arm-rebot/render/urdf_arm.py) | Blender scripts that place Seeed's arm (URDF + meshes) on the frame v3 model. The arm CAD itself comes from Seeed: [Seeed-Projects/reBot-DevArm](https://github.com/Seeed-Projects/reBot-DevArm) |
+| Frame v2 (history) | [`cemani_frame.py`](docs/rebuild-2026/frame-v2/model/cemani_frame.py) | Blender script for the October 2026 frame plan |
+| Vendor parts | [ZLAC8015D driver STEP](ZLAC8015D%20V4.0/ZLAC8015D%20V4.0/ZLAC8015D%20V4.0%20Drawings/ZLAC8015D-V4_0-20250311.STEP), [ZLLG80ASM250 hub motor STP](ZLLG80ASM250-4096%20V2.18/ZLLG80ASM250-4096%20V2.18%20Drawings/ZLLG80ASM250-4096%20V2.18-20240808.stp) | Maker drawings, included for reference |
+
+**Not in the repo yet, plainly:**
+- There is no single CAD file (STEP or STL) of the whole current robot. The current whole robot (frame, 4-wheel steering, lift mast, both arms, wiring, shell) is built in code for the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html) and has not been exported as CAD.
+- The front steering's per-part STEP files, its .glb/.stl exports and the build script listed in [CAD-README](docs/rebuild-2026/frame-v3/assembly/CAD-README.md) are not checked in yet; only the full front assembly STEP is.
+- No rear axle CAD yet (it will be a copy of the front), and no CAD for the lift mast or the arm 2 platform.
+
 
 <a id="demo"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s01-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s01-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s01-banner.svg" width="100%" alt="01. Demo. Four videos of the real robot"></picture>
@@ -373,7 +421,7 @@ If you add new secrets while working on your fork, put them in a file that match
 
 <a id="roadmap"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s07-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s07-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s07-banner.svg" width="100%" alt="07. Roadmap and license. What works now and what is next"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s07-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s07-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s07-r1.svg" width="100%" alt="Rebuild in progress. Longer 2020 frame and front-wheel steering to stop the shudder in turns. Next. IMU upgrade, RealSense D455, auto-docking. License. Hardware CERN-OHL-S-2.0, software GPL-3.0-or-later, docs and media CC-BY-SA-4.0."></picture>
+<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/eb68ce9200211dcd908bcf12a16a0e1b33bbe7a3/assets/readme/s07-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/eb68ce9200211dcd908bcf12a16a0e1b33bbe7a3/assets/readme/s07-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/eb68ce9200211dcd908bcf12a16a0e1b33bbe7a3/assets/readme/s07-r1.svg" width="100%" alt="Rebuild in progress. Longer 2020 frame and 4-wheel steering to stop the shudder in turns. Next. IMU upgrade, RealSense D455, auto-docking. License. Hardware CERN-OHL-S-2.0, software GPL-3.0-or-later, docs and media CC-BY-SA-4.0."></picture>
 
 ### Working Now
 - [x] Skid-steer drive with Xbox controller + web joystick
@@ -392,8 +440,8 @@ If you add new secrets while working on your fork, put them in a file that match
 - [x] A* path planning with frontier exploration ([`server-navigation.js`](vps-server/server-navigation.js))
 - [x] Loop closure via LIDAR fingerprints ([`server-scan-matcher.js`](vps-server/server-scan-matcher.js))
 
-### Front steering v3 (Nov 2026)
-Cemani is getting real steering on the front wheels to stop the shudder skid steer causes in turns. Each front corner now turns on a ¾ in flange bearing (UCF204-12) bolted under two 2020 rails. A ¾ x 2 in clevis pin is the kingpin, a clamp collar locks it to a ¼ in aluminum steering plate, and the existing black shock plate hangs under that plate on 15 mm standoffs, so the whole corner (shock, arms, hub motor) swivels together. A 5/16 tie rod with heim joints links the two plates, and one Glideforce 4 in linear actuator, mounted on a short 2020 piece under the left side rail, pushes the right plate. The Teensy 4.1 reads the actuator's built-in pot and holds the angle, about 30° each way. Front first to test every part, then an identical rear axle for 4-wheel steering.
+### 4-wheel steering v3 (Nov 2026)
+Cemani is getting 4-wheel steering to stop the shudder skid steer causes in turns. The front axle is built first to test every part, then an identical rear axle. Each front corner turns on a ¾ in flange bearing (UCF204-12) bolted under two 2020 rails. A ¾ x 2 in clevis pin is the kingpin, a clamp collar locks it to a ¼ in aluminum steering plate, and the existing black shock plate hangs under that plate on 15 mm standoffs, so the whole corner (shock, arms, hub motor) swivels together. A 5/16 tie rod with heim joints links the two plates, and one Glideforce 4 in linear actuator, mounted on a short 2020 piece under the left side rail, pushes the right plate. The Teensy 4.1 reads the actuator's built-in pot and holds the angle, about 30° each way.
 
 - Parts and order status: [steering-v3/PARTS-ORDERED.md](steering-v3/PARTS-ORDERED.md), parts list: [PARTS-FRONT.md](steering-v3/PARTS-FRONT.md), fit check: [FIT_CHECK.md](steering-v3/FIT_CHECK.md), forces and physics: [PHYSICS.md](steering-v3/PHYSICS.md)
 - **[Live 3D corner view](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3-view/corner-cart.html)** (works on phone: tap Play, drag to spin, Cut in half to see inside), buy list: [buy-list.html](steering-v3-view/buy-list.html)
@@ -401,11 +449,7 @@ Cemani is getting real steering on the front wheels to stop the shudder skid ste
 - Whole robot model with the new steering: [frame v3](docs/rebuild-2026/frame-v3/README.md)
 
 ### Building Next
-- [ ] **Rebuild in progress:** 2020 frame v3 is built; front steering v3 parts are ordered (see above). Plan history: [docs/rebuild-2026](docs/rebuild-2026/README.md), current frame: [frame v3](docs/rebuild-2026/frame-v3/README.md)
-
-  ![4-wheel steering](docs/rebuild-2026/frame-v3/assembly/steering-4ws.gif)
-
-  [Interactive build](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/archive/frame-v3-assembly/viewer-4ws-ucf204.html?real), [frame v3](docs/rebuild-2026/frame-v3/README.md). Plan, measurements and parts: [docs/rebuild-2026](docs/rebuild-2026/README.md), latest frame: [frame v2](docs/rebuild-2026/frame-v2/README.md)
+- [ ] **Rebuild in progress:** 2020 frame v3 is built; the front axle steering parts are ordered (see above). The whole robot as planned now: [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html). Current frame: [frame v3](docs/rebuild-2026/frame-v3/README.md), plan, measurements and history: [docs/rebuild-2026](docs/rebuild-2026/README.md)
 - [ ] IMU upgrade (BNO085 - accelerometer + gyroscope)
 - [ ] Intel RealSense D455 depth camera
 - [ ] Auto-docking charging station
@@ -413,7 +457,7 @@ Cemani is getting real steering on the front wheels to stop the shudder skid ste
 - [ ] Patrol route scheduling (time-based rounds)
 
 ### Future Vision
-- [ ] Robotic arms: two reBot B601-DM planned, see [arm-rebot](arm-rebot/) (scoop poop, pour chicken feed, grab objects)
+- [ ] Robotic arms: two reBot B601-DM, the front arm plants seeds and the back arm (on a lift mast) harvests them, see [arm-rebot](arm-rebot/); later jobs: scoop poop, pour chicken feed, grab objects
 - [ ] Dog walking with leash tension control
 - [ ] Chicken coop automation (feeding, door open/close)
 - [ ] Voice commands via phone
