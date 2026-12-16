@@ -86,11 +86,15 @@ A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket 
 
 ## CAD files
 
-Everything below is in this repo, grouped by assembly.
+> [!WARNING]
+> **Still in the build phase. Please don't build from this yet.**
+> I haven't built or tested the 4-wheel steering on the real robot yet. These files are my working design, and parts of it may change once I put it together. I don't recommend anyone build or use it until you've completely thought it through yourself, or wait for me to build it first and post how it went.
+
+Everything below is in this repo, grouped by assembly. The steering CAD is explained in [steering-v3/cad/README.md](steering-v3/cad/README.md).
 
 | Assembly | Files | What it is |
 |---|---|---|
-| Front axle steering (2 corners + tie rod + actuator) | [`steering-v3/cad/front_steering_assembly.step`](steering-v3/cad/front_steering_assembly.step) | Full STEP assembly, every solid named and colored, straight-ahead pose. Browser view: [`viewer.html`](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3/cad/viewer.html), part list: [`parts_list.json`](steering-v3/cad/parts_list.json), renders: [`renders/`](steering-v3/cad/renders/) |
+| Front axle steering (2 corners + tie rod + actuator) | [`steering-v3/cad/front_steering_assembly.step`](steering-v3/cad/front_steering_assembly.step) | STEP assembly of an earlier build (collar not picked yet, M6 bearing bolts), every solid named, straight-ahead pose. It does not match the parts ordered 11/18. Browser view: [`viewer.html`](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3/cad/viewer.html), part list: [`parts_list.json`](steering-v3/cad/parts_list.json), renders: [`renders/`](steering-v3/cad/renders/) |
 | Steering plates | [`steer-plate-left-fixA.dxf`](steering-v3-view/plates/steer-plate-left-fixA.dxf), [`steer-plate-right-fixA.dxf`](steering-v3-view/plates/steer-plate-right-fixA.dxf) | Laser-cut outlines, ¼ in aluminum. Printable test template: [`make_template.py`](steering-v3-view/template/make_template.py), [`make_template_pdf.py`](steering-v3-view/template/make_template_pdf.py) |
 | Frame v3 + 4-wheel steering geometry | [`cemani_frame_v3.py`](docs/rebuild-2026/frame-v3/model/cemani_frame_v3.py), [`callouts.py`](docs/rebuild-2026/frame-v3/model/callouts.py) | Blender script that builds the frame v3 model and renders it (see [frame v3](docs/rebuild-2026/frame-v3/README.md#model)) |
 | Arms | [`rebot-mount-plate.dxf`](arm-rebot/rebot-mount-plate.dxf), [`make_arm_plate.py`](arm-rebot/make_arm_plate.py) | Arm 1 mounting plate (laser cut). Arm 2 rides the lift mast instead |

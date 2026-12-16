@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Still in the build phase. Please don't build from this yet.**
+> I haven't built or tested this steering on the real robot yet. These files are my working design, and parts of it may change once I put it together. I don't recommend anyone build or use it until you've completely thought it through yourself, or wait for me to build it first and post how it went.
+
 # 4-wheel-steering parts list (2026-11-16)
 
 Design: 4 identical corners (UCF204-12 on 4 M6 bolts into T-nuts under the side rail + a 2nd 2020 rail 64 mm inboard), 3/4 in shaft, 3/4 in flanged collar, 1/4 in steering plate, existing black plate. 2 axles, each with 1 tie rod (2 heim joints) and 1 actuator.

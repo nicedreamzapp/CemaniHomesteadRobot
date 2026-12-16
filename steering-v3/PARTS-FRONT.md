@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Still in the build phase. Please don't build from this yet.**
+> I haven't built or tested this steering on the real robot yet. These files are my working design, and parts of it may change once I put it together. I don't recommend anyone build or use it until you've completely thought it through yourself, or wait for me to build it first and post how it went.
+
 > Order status (what was actually bought 11/18) is in [PARTS-ORDERED.md](PARTS-ORDERED.md); the IN CART / ADD notes below are the 11/17 cart pass.
 
 # Front steering parts list (2 corners + 1 tie rod), 2026-11-16

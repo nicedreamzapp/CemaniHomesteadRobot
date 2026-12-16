@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Still in the build phase. Please don't build from this yet.**
+> I haven't built or tested this steering on the real robot yet. These files are my working design, and parts of it may change once I put it together. I don't recommend anyone build or use it until you've completely thought it through yourself, or wait for me to build it first and post how it went.
+
 # Cemani front steering CAD (2 front corners + front axle)
 
 Real parametric model (OpenCascade via cadquery 2.8). Units mm. x = right, y = forward, z = up, z = 0 is the bottom face of the 2020 frame.

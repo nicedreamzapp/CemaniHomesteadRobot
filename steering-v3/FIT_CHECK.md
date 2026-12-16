@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Still in the build phase. Please don't build from this yet.**
+> I haven't built or tested this steering on the real robot yet. These files are my working design, and parts of it may change once I put it together. I don't recommend anyone build or use it until you've completely thought it through yourself, or wait for me to build it first and post how it went.
+
 > Note 11/18: the bearing part of this check (KFL001, AXK1226, M12 bolt, back spacers) is the earlier 11/15 design. The built design is Fix A (UCF204-12, 3/4 x 2 clevis pin, Ruland collar, 15 mm standoffs); see [PARTS-ORDERED.md](PARTS-ORDERED.md). The actuator fix below is current.
 
 # Front steering fit check (2026-11-15), from the real listings (parts/specs.json)

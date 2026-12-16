@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Still in the build phase. Please don't build from this yet.**
+> I haven't built or tested this steering on the real robot yet. These files are my working design, and parts of it may change once I put it together. I don't recommend anyone build or use it until you've completely thought it through yourself, or wait for me to build it first and post how it went.
+
 # Front steering v3: what is ordered (2026-11-18)
 
 Front axle only (2 corners + 1 tie rod + 1 actuator). The rear axle for 4-wheel steering comes later as an identical copy.

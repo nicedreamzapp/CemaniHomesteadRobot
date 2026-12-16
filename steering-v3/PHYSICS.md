@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Still in the build phase. Please don't build from this yet.**
+> I haven't built or tested this steering on the real robot yet. These files are my working design, and parts of it may change once I put it together. I don't recommend anyone build or use it until you've completely thought it through yourself, or wait for me to build it first and post how it went.
+
 # Front steering physics (steering-v3, Fix A), 2026-11-18
 
 > **11/18 update: fix applied.** The right plate's actuator hole is now at (48, -63) in the DXF, the cardboard template and the 3D corner view, and the bracket pin moves about 54 mm toward the robot center (x = -176). The dead-center problem below is solved.
