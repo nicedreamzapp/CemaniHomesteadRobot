@@ -4,7 +4,7 @@ import { chromium } from '/Users/dtribe/Desktop/PROJECTS/marketplace-realism/npm
 import { spawn } from 'node:child_process';
 import path from 'node:path';
 const out = process.argv[2] || 'steering_builds_itself.mp4';
-const page_url = 'file://' + path.resolve('viewer-4ws-ucf204.html?real') + '?record';
+const page_url = 'file://' + path.resolve('../../../archive/frame-v3-assembly/viewer-4ws-ucf204.html?real') + '?record';
 const FPS = 24;
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=metal', '--enable-unsafe-swiftshader'] });
 const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });

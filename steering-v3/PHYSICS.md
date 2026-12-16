@@ -6,7 +6,7 @@
 Source of truth used: `steering-v3/FIT_CHECK.md`, `PARTS-FRONT.md`, `PARTS-4WS.md`, `HARDWARE-INVENTORY.md`,
 the DXFs in `steering-v3-view/plates/` (hole coordinates), `steering-v3-view/steps-4ws.js` (window.DIMS),
 `steering-v3-view/corner-cart.html` (arm hole override, actuator direction `ad`, suspension module `SM`, pin),
-and `steering-v3/viewer-4ws-ucf204.html` (bracket pin position, frame constants XR, YAX).
+and `docs/archive/steering-v3/viewer-4ws-ucf204.html` (bracket pin position, frame constants XR, YAX).
 Calculation scripts were run in /tmp (not saved in the repo); every number below can be re-derived from the formulas shown.
 
 ## What this means (plain words)

@@ -31,7 +31,7 @@ The front stack is 54 mm deep. Front steering goes in first; the back corners st
 
 ![It builds itself, step by step](assembly/build-4ws.gif)
 
-**Interactive build:** [watch it build itself, part by part](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/rebuild-2026/frame-v3/assembly/viewer-4ws-ucf204.html?real). Every step shows the parts it adds, how many, and whether to buy them. "Front parts list" opens the whole front shopping list. Side by side with photos of the real robot: [compare page](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/rebuild-2026/frame-v3/assembly/compare-real.html).
+**Interactive build:** [watch it build itself, part by part](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/archive/frame-v3-assembly/viewer-4ws-ucf204.html?real). Every step shows the parts it adds, how many, and whether to buy them. "Front parts list" opens the whole front shopping list. Side by side with photos of the real robot: [compare page](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/archive/frame-v3-assembly/compare-real.html).
 
 ![Buy list on each step](assembly/step-buy-labels.jpg)
 
