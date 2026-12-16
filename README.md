@@ -2,13 +2,26 @@
 
 # Cemani Homestead Robot
 
-## [Explore Cemani in 3D &rarr;](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html)
+**A 4-wheel-steering homestead robot with two robot arms on a lift mast. Open source: the code, the build docs, the CAD and an interactive 3D model are all here.**
 
-**[Open the Cemani 3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html)** is the best way to explore the build: the whole robot as it is planned now, with 4-wheel steering, the 4040 lift mast on the back end, both reBot arms (play the handoff, control them yourself, lock them for travel), the real wiring and the plexi shell. Spin it, tap any part, works on a phone.
+<a href="https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html"><img src="cad/full-robot/cemani-preview-front.png" width="440" alt="Cemani, the whole robot: 4-wheel steering, the front arm on the low box and the back arm on the 4040 lift mast"></a>
+
+## Everything in one place
+
+| | |
+|---|---|
+| **[Interactive 3D robot](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html)** | The whole robot as planned now. Spin it, steer all four wheels, play the arm handoff, lock the arms for travel, see every wire. Works on a phone. |
+| **[Full robot model](cad/full-robot/README.md)** | The whole robot as .glb and .stl, 68 named part groups (snapshot of December 16, 2026) |
+| **[All build docs](#docs)** | Frame, 4-wheel steering, arms, lift mast, power and work mode, history |
+| **[CAD files](#cad-files)** | Every CAD file in this repo, by assembly |
+| **[Parts list](https://nicedreamzwholesale.com/robot-parts/)** | What goes on the robot, with where to buy it |
+| **[Wiring guide](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/wiring/)** | One tab per component, real photos, every wire |
+| **[Arms](arm-rebot/README.md)** | Two Seeed reBot B601-DM: the front arm plants seeds, the back arm (on the lift) harvests |
+| **[Videos](#demo)** | The real robot driving, pulling a cart, and the build |
+
+<em>The design is really fluid right now and can change at any time as I add new things and work out what makes the robot run right. The 3D page and the full robot model are a snapshot of where it is today, and the 4-wheel steering is still in the build phase, so please don't build from the steering CAD yet.</em>
 
 <em>Note: this is our first plan. There are definitely some discrepancies with the frame, and we have not completed the four wheel steering yet, so you will most likely see some changes.</em>
-
-[3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html) | [Parts list](https://nicedreamzwholesale.com/robot-parts/) | [Docs](#docs) | [CAD files](#cad-files) | [Wiring guide](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/wiring/)
 
 Watch Cemani in action:
 
@@ -43,9 +56,9 @@ A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket 
 
 ---
 
-![Cemani plan: 4-wheel steering and two reBot arms, each doing its own job](arm-rebot/renders/cemani-mast-side.jpg)
+![Cemani from the back: the 4040 lift mast with arm 2, and arm 1 on the front low box](cad/full-robot/cemani-preview-back.png)
 
-*Concept render from December 4, 2026: 4-wheel steering and the back arm's lift mast ([arm plans](arm-rebot/)). The current version is the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html).*
+*The back of the robot from the [full robot model](cad/full-robot/README.md) (December 16, 2026). Spin it on the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html).*
 
 ---
 
@@ -62,6 +75,7 @@ A 1kW, four-hub-motor rover for a homestead, with its own firmware, a WebSocket 
 ## Docs
 
 **The build now**
+- [Full robot model](cad/full-robot/README.md): the whole robot as .glb and .stl
 - [Cemani 3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html): the whole robot as planned now (start here)
 - [Parts list](https://nicedreamzwholesale.com/robot-parts/) and [hardware inventory](HARDWARE-INVENTORY.md) (every part on the robot now)
 - [Wiring guide](https://nicedreamzapp.github.io/CemaniHomesteadRobot/docs/wiring/): one tab per component, real photos, every wire
@@ -97,15 +111,16 @@ Everything below is in this repo, grouped by assembly. The steering CAD is expla
 | Front axle steering (2 corners + tie rod + actuator) | [`steering-v3/cad/`](steering-v3/cad/README.md): [`front_steering_assembly.step`](steering-v3/cad/front_steering_assembly.step), `.glb`/`.stl`, [`parts/`](steering-v3/cad/parts/) (40 part STEPs + 2 plate DXFs), [`build_front_cad.py`](steering-v3/cad/build_front_cad.py) | Full STEP assembly (clevis-pin build, November 16), one STEP per part and the script that builds them. **Still in the build phase, and it does not match the parts ordered 11/18 yet** (Ruland collar, 15 mm standoffs, M5 x 40). Browser view: [`viewer.html`](https://nicedreamzapp.github.io/CemaniHomesteadRobot/steering-v3/cad/viewer.html), part list: [`parts_list.json`](steering-v3/cad/parts_list.json), renders: [`renders/`](steering-v3/cad/renders/) |
 | Steering plates | [`steer-plate-left-fixA.dxf`](steering-v3-view/plates/steer-plate-left-fixA.dxf), [`steer-plate-right-fixA.dxf`](steering-v3-view/plates/steer-plate-right-fixA.dxf) | Laser-cut outlines, ¼ in aluminum. Printable test template: [`make_template.py`](steering-v3-view/template/make_template.py), [`make_template_pdf.py`](steering-v3-view/template/make_template_pdf.py) |
 | Frame v3 + 4-wheel steering geometry | [`cemani_frame_v3.py`](docs/rebuild-2026/frame-v3/model/cemani_frame_v3.py), [`callouts.py`](docs/rebuild-2026/frame-v3/model/callouts.py) | Blender script that builds the frame v3 model and renders it (see [frame v3](docs/rebuild-2026/frame-v3/README.md#model)) |
+| Whole robot | [`cemani-full-robot.glb`](cad/full-robot/cemani-full-robot.glb), [`cemani-full-robot.stl`](cad/full-robot/cemani-full-robot.stl) | Whole robot model, 68 named part groups, exported from the 3D page on December 16, 2026. A working snapshot, not a build drawing: frame, mast, lift and shell are drawn approximations, wiring not included. See [cad/full-robot](cad/full-robot/README.md) |
 | Arms | [`rebot-mount-plate.dxf`](arm-rebot/rebot-mount-plate.dxf), [`make_arm_plate.py`](arm-rebot/make_arm_plate.py) | Arm 1 mounting plate (laser cut). Arm 2 rides the lift mast instead |
 | Arms on the robot (renders) | [`render_cemani_mast.py`](arm-rebot/render/render_cemani_mast.py), [`render_cemani_with_arm.py`](arm-rebot/render/render_cemani_with_arm.py), [`urdf_arm.py`](arm-rebot/render/urdf_arm.py) | Blender scripts that place Seeed's arm (URDF + meshes) on the frame v3 model. The arm CAD itself comes from Seeed: [Seeed-Projects/reBot-DevArm](https://github.com/Seeed-Projects/reBot-DevArm) |
 | Frame v2 (history) | [`cemani_frame.py`](docs/rebuild-2026/frame-v2/model/cemani_frame.py) | Blender script for the October 2026 frame plan |
 | Vendor parts | [ZLAC8015D driver STEP](ZLAC8015D%20V4.0/ZLAC8015D%20V4.0/ZLAC8015D%20V4.0%20Drawings/ZLAC8015D-V4_0-20250311.STEP), [ZLLG80ASM250 hub motor STP](ZLLG80ASM250-4096%20V2.18/ZLLG80ASM250-4096%20V2.18%20Drawings/ZLLG80ASM250-4096%20V2.18-20240808.stp) | Maker drawings, included for reference |
 
 **Not in the repo yet, plainly:**
-- There is no single CAD file (STEP or STL) of the whole current robot. The current whole robot (frame, 4-wheel steering, lift mast, both arms, wiring, shell) is built in code for the [3D page](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html) and has not been exported as CAD.
+- There is no STEP of the whole robot. The [full robot model](cad/full-robot/README.md) is a mesh (.glb/.stl) export of the 3D page, and its frame, mast, lift and shell are approximations.
 - The front steering CAD does not match the parts ordered 11/18 yet (Ruland collar, 15 mm standoffs, M5 x 40 screws).
-- No rear axle CAD yet (it will be a copy of the front), and no CAD for the lift mast or the arm 2 platform.
+- No rear axle STEP yet (it will be a copy of the front), and no measured CAD for the lift mast or the arm 2 platform beyond the approximations in the full robot model.
 
 
 <a id="demo"></a>
@@ -276,7 +291,7 @@ Depth Anything V2        Laser Point Cloud
 
 <a id="architecture"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s05-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s05-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s05-banner.svg" width="100%" alt="05. Architecture and hardware. Five devices, one rover"></picture>
-<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s05-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s05-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/d1931918f90738727f2ef075b3a2d3867dce688f/assets/readme/s05-r1.svg" width="100%" alt="4 hub motors, 1kW total. 4x ZLLG80ASM250, 250W each. 24V LiFePO4 8S. 720Wh. ~80 lbs. 100+ lbs payload tested."></picture>
+<picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/b77b664b5089db935c9dc91e94b06d6e1eda57d0/assets/readme/s05-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/b77b664b5089db935c9dc91e94b06d6e1eda57d0/assets/readme/s05-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/CemaniHomesteadRobot/b77b664b5089db935c9dc91e94b06d6e1eda57d0/assets/readme/s05-r1.svg" width="100%" alt="4 hub motors, 1kW total. 4x ZLLG80ASM250, 250W each. 24V LiFePO4 8S. 768Wh. ~80 lbs. 100+ lbs payload tested."></picture>
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
@@ -324,7 +339,7 @@ Wiring guide: one tab per component, real photos, every wire: [open the guide](h
 | **Compass** | HMC5883L magnetometer |
 | **GPS** | Serial @ 38400 baud |
 | **Encoders** | 4096 counts/rev (built into ZLAC drivers) |
-| **Power** | 24V LiFePO4 8S, 720Wh |
+| **Power** | 24V LiFePO4 8S (2x 12.8V 30Ah in series), about 768Wh |
 | **Wheels** | 8" pneumatic, direct hub motor drive |
 | **Frame** | 2020 aluminum extrusion |
 | **Weight** | ~80 lbs, 100+ lbs payload tested |
