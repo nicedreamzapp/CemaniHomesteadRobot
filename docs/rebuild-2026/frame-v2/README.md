@@ -80,7 +80,7 @@ I'm building it this week from the 2020 pieces off the current robot. I'll add p
 
 The corners are drawn from photos of the current robot, and each wheel module stays exactly as it is. A black plate bolts under the frame, and two black side plates hang from it. A double swing arm pivots at their bottom and reaches out toward the end of the robot to the hub motor's axle. A coil-over shock sits at an angle between the side plates, from the top plate down to the arm near the axle.
 
-At the front, the steering pivot goes between the frame and the black plate (see [the steering plan](../README.md#front-steering)). At the back, a spacer of the same height keeps the robot level.
+At the front, the steering pivot goes between the frame and the black plate (see [the steering plan](../README.md#steering-v3-nov-2026-front-axle-first-then-the-rear)). At the back, a spacer of the same height keeps the robot level.
 
 ## Steering assist
 
