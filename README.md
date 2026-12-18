@@ -8,7 +8,7 @@
 
 ## No joystick. No code. Grab the arm with your mouse or your finger and move it.
 
-<a href="https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html"><img src="assets/readme/arm-controller.jpg" width="620" alt="The Cemani arm controller: the whole robot in 3D with both arms ready to grab and move"></a>
+<a href="https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html"><img src="assets/readme/arm-controller.jpg" width="900" alt="The Cemani arm controller: the whole robot in 3D with both arms ready to grab and move"></a>
 
 ### [▶ Open the arm controller](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html)
 
