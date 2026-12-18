@@ -23,6 +23,17 @@ I built a controller where you just reach in and move the robot like it is sitti
 
 Every move is checked against every part of the robot as you go, so the arm stops the moment it would touch something. The joints move at their real speeds and stay inside their real limits. **Home arms**, **Travel lock** and **Undo** are one tap away.
 
+> [!IMPORTANT]
+> **Cemani is changing every day.** I adjust the design daily as I add new things and learn what makes the robot run right. Right now I'm waiting on the last steering parts to arrive. When they do, the 4-wheel steering goes on, and that will be one of the biggest milestones of this whole build.
+
+### Built with Tnkr and Seeed Studio
+
+The two arms are **[Seeed Studio reBot](https://github.com/Seeed-Projects/reBot-DevArm)** arms, coming to Cemani through **[Tnkr](https://tnkr.ai)**, a full stack workspace for people building real robots. The front arm plants seeds and the back arm, up on the lift, harvests what grew.
+
+**Come build with us.** Questions, ideas, your own robot, all of it is welcome on the Tnkr Discord:
+
+### [Join the Tnkr Discord](https://discord.gg/DGqEXhQ3Sb)
+
 ---
 
 # Cemani Homestead Robot
