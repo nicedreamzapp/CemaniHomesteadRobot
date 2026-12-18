@@ -1,5 +1,9 @@
 <div align="center">
 
+<h3>Built with <a href="https://tnkr.ai">Tnkr</a> and <a href="https://www.seeedstudio.com/reBot-Arm-B601-DM-Bundle.html">Seeed Studio</a></h3>
+
+<a href="https://tnkr.ai"><img src="https://img.shields.io/badge/Join-Tnkr-111111?style=for-the-badge&logo=rocket&logoColor=white" alt="Join Tnkr"></a> <a href="https://discord.gg/DGqEXhQ3Sb"><img src="https://img.shields.io/badge/Tnkr-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Tnkr Discord"></a> <a href="https://www.seeedstudio.com/reBot-Arm-B601-DM-Bundle.html"><img src="https://img.shields.io/badge/Seeed_Studio-reBot_Arm-0E8A16?style=for-the-badge&logo=seeed&logoColor=white" alt="Seeed Studio reBot Arm"></a>
+
 # Control the robot arms right from your screen
 
 ## No joystick. No code. Grab the arm with your mouse or your finger and move it.
@@ -23,16 +27,49 @@ I built a controller where you just reach in and move the robot like it is sitti
 
 Every move is checked against every part of the robot as you go, so the arm stops the moment it would touch something. The joints move at their real speeds and stay inside their real limits. **Home arms**, **Travel lock** and **Undo** are one tap away.
 
-> [!IMPORTANT]
-> **Cemani is changing every day.** I adjust the design daily as I add new things and learn what makes the robot run right. Right now I'm waiting on the last steering parts to arrive. When they do, the 4-wheel steering goes on, and that will be one of the biggest milestones of this whole build.
+<table><tr><td>
 
-### Built with Tnkr and Seeed Studio
+⚠️ **Cemani is changing every day.** I adjust the design daily as I add new things and learn what makes the robot run right. Right now I'm waiting on the last steering parts to arrive. When they do, the 4-wheel steering goes on, and that will be one of the biggest milestones of this whole build.
 
-The two arms are **[Seeed Studio reBot](https://github.com/Seeed-Projects/reBot-DevArm)** arms, coming to Cemani through **[Tnkr](https://tnkr.ai)**, a full stack workspace for people building real robots. The front arm plants seeds and the back arm, up on the lift, harvests what grew.
+</td></tr></table>
 
-**Come build with us.** Questions, ideas, your own robot, all of it is welcome on the Tnkr Discord:
+---
 
-### [Join the Tnkr Discord](https://discord.gg/DGqEXhQ3Sb)
+# Made possible by Tnkr and Seeed Studio
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## [Tnkr](https://tnkr.ai)
+
+**A full stack workspace for building real robots.** Tnkr brought the two reBot arms to Cemani, and it is where builders share their robots, kits and know how.
+
+**Join Tnkr:** [tnkr.ai](https://tnkr.ai)<br>
+**Chat with the builders:** [Tnkr Discord](https://discord.gg/DGqEXhQ3Sb)<br>
+**See what people are building:** [Explore](https://tnkr.ai/explore)<br>
+**Robot kits:** [tnkr.ai/kits](https://tnkr.ai/kits)<br>
+**Docs and the desktop app:** [tnkr.ai/docs](https://tnkr.ai/docs)<br>
+**Follow:** [X](https://x.com/tnkrdotai) · [LinkedIn](https://www.linkedin.com/company/tnkr-ai) · [Instagram](https://www.instagram.com/tnkrhq/) · [GitHub](https://github.com/tnkrai)
+
+</td>
+<td width="50%" valign="top">
+
+## [Seeed Studio](https://www.seeedstudio.com)
+
+**The maker of the reBot Arm B601-DM**, the arm on both ends of Cemani. The front arm plants seeds, and the back arm, up on the lift, harvests what grew.
+
+**Get the arm:** [reBot Arm B601-DM](https://www.seeedstudio.com/reBot-Arm-B601-DM-Bundle.html)<br>
+**Arm guide:** [reBot wiki](https://wiki.seeedstudio.com/rebot_arm_b601_dm_grasping_demo/)<br>
+**Arm code and CAD:** [reBot-DevArm on GitHub](https://github.com/Seeed-Projects/reBot-DevArm)<br>
+**Chat with the community:** [Seeed Discord](https://discord.gg/eWkprNDMU7)<br>
+**Follow:** [X](https://x.com/seeedstudio) · [YouTube](https://www.youtube.com/@SeeedStudio) · [GitHub](https://github.com/Seeed-Studio)
+
+</td>
+</tr>
+</table>
+
+### Come build with us: [Join Tnkr](https://tnkr.ai) and say hi on the [Tnkr Discord](https://discord.gg/DGqEXhQ3Sb)
 
 ---
 
