@@ -1,5 +1,30 @@
 <div align="center">
 
+# Control the robot arms right from your screen
+
+## No joystick. No code. Grab the arm with your mouse or your finger and move it.
+
+<a href="https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html"><img src="assets/readme/arm-controller.jpg" width="620" alt="The Cemani arm controller: the whole robot in 3D with both arms ready to grab and move"></a>
+
+### [▶ Open the arm controller](https://hq.nicedreamzwholesale.com/v/cemani-outer-shell-00231bd0b3b7/index.html)
+
+**Works on a computer or a phone. Nothing to install.**
+
+I built a controller where you just reach in and move the robot like it is sitting in front of you. Press on the claw and drag it, and the whole arm bends to follow your hand the way a real arm would. No joints to figure out, no sliders, no joystick to learn.
+
+| Do this | And the robot does this |
+|---|---|
+| **Drag the claw** | The whole arm follows your mouse or finger |
+| **Two fingers, or hold Shift** | Pulls the claw toward you or pushes it away |
+| **Double tap one joint** | Turns just that joint, with its real limits shown on a ring |
+| **Double tap the fingers** | Opens and closes the gripper |
+| **Drag the lift** | Raises and lowers the back arm on the mast |
+| **Drag a wheel** | Steers the robot |
+
+Every move is checked against every part of the robot as you go, so the arm stops the moment it would touch something. The joints move at their real speeds and stay inside their real limits. **Home arms**, **Travel lock** and **Undo** are one tap away.
+
+---
+
 # Cemani Homestead Robot
 
 **A 4-wheel-steering homestead robot with two robot arms on a lift mast. Open source: the code, the build docs, the CAD and an interactive 3D model are all here.**
