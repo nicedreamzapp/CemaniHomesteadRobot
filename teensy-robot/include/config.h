@@ -102,7 +102,8 @@
 
 // ╔═══════════════════════════════════════════════════════════════════════════════╗
 // ║  SAFETY WATCHDOG - CRITICAL: These values save lives                          ║
-// ║  INCIDENT: Jan 25, 2026 - 2 second timeout was TOO LONG - people were injured ║
+// ║  INCIDENT: Jan 25, 2026 - 2 second timeout was TOO LONG - it cut my hand      ║
+// ║  No stitches. In a crowd it could have been far worse. Take it seriously.     ║
 // ║  NOTE: Timeouts must account for blocking operations (Modbus 15ms, I2C, etc)  ║
 // ╚═══════════════════════════════════════════════════════════════════════════════╝
 // Auto-stop motors if no commands received within timeout

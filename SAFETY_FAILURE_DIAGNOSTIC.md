@@ -225,7 +225,7 @@ Based on the code analysis, here's what likely happened:
 7. **Watchdog didn't trigger** because KEEPALIVE was still being sent
 8. **Manual override expired** after 5 seconds
 9. **Mapping resumed** and sent robot_spin command
-10. **Robot spun/moved into crowd**
+10. **Robot moved while I was working on it and cut my hand.** No stitches, nobody else hurt. In a crowd it could have been much worse, so treat this as a serious warning.
 
 ---
 
@@ -281,5 +281,5 @@ The robot should NOT be operated until fixes 1-5 above are implemented and teste
 ---
 
 *Document generated: 2026-01-25*
-*Incident: Robot collision with injuries*
+*Incident: unexpected movement, operator's hand cut, no stitches, nobody else hurt*
 *Analysis by: Claude Code Safety Audit*
