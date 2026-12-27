@@ -572,3 +572,7 @@ Multi-licensed, all copyleft: hardware under CERN-OHL-S-2.0, software under GPL-
 [GitHub](https://github.com/nicedreamzapp) | [Reddit](https://www.reddit.com/r/robotics/comments/1ov3k5v/)
 
 </div>
+
+---
+
+**More from me:** [Claude Code Local](https://github.com/nicedreamzapp/claude-code-local), Claude Code on your own computer when your usage runs out · [MLX models on Hugging Face](https://huggingface.co/divinetribe) · [all my projects](https://github.com/nicedreamzapp)
